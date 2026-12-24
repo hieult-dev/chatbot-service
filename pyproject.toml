@@ -1,5 +1,5 @@
 [project]
-name = "ielts-chatbot"
+name = "chatbot-service"
 version = "0.1.0"
 description = "IELTSPath study chatbot: dictionary lookup and answers from lesson theory"
 requires-python = ">=3.13"

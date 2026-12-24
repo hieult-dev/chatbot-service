@@ -1,6 +1,8 @@
 # Model chạy trên máy. Lần đầu cần tải model:
 #   docker compose up -d
 #   docker compose exec ollama ollama pull gemma3:4b
+name: chatbot-service
+
 services:
   ollama:
     image: ollama/ollama:latest
