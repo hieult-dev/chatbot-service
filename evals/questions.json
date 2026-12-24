@@ -1,0 +1,24 @@
+[
+  {"question": "False và Not Given khác nhau thế nào?", "kind": "lesson", "lessons": ["TF1"], "answer_has": ["không có thông tin"]},
+  {"question": "Làm dạng Matching Headings như thế nào?", "kind": "lesson", "lessons": ["L4"]},
+  {"question": "skimming là gì?", "kind": "lesson", "lessons": ["R50-1", "R60-1"]},
+  {"question": "Collocation là gì?", "kind": "lesson", "lessons": ["S6-16", "V50-2"], "answer_has": ["đi cùng nhau"]},
+  {"question": "Nên chia 40 phút viết Task 2 ra sao?", "kind": "lesson", "lessons": ["W60-4", "W60-6"], "answer_has": ["2 phút", "5 phút", "30 phút", "3 phút"]},
+  {"question": "Overview của bài Task 1 viết gì?", "kind": "lesson", "lessons": ["W1", "W60-5", "W60-2"]},
+  {"question": "Khi nào dùng thì hiện tại hoàn thành trong bài viết?", "kind": "lesson", "lessons": ["W60-1"]},
+  {"question": "Trong 1 phút chuẩn bị Part 2 nên ghi chú gì?", "kind": "lesson", "lessons": ["S6-8", "S6-2"]},
+  {"question": "Quên từ khi đang nói thì xử lý thế nào?", "kind": "lesson", "lessons": ["S6-17", "S60-2"]},
+  {"question": "cach phan biet so fifteen va fifty khi nghe", "kind": "lesson", "lessons": ["L50-4", "LS1"], "answer_has": ["nhấn"]},
+  {"question": "Bài Reading có bao nhiêu phút và bao nhiêu câu?", "kind": "lesson", "lessons": ["R50-8", "R80-2"], "answer_has": ["60", "40"]},
+  {"question": "Làm sao để bài viết của tôi đỡ rời rạc?", "kind": "lesson", "lessons": ["W4", "W60-3"]},
+
+  {"question": "mitigate", "kind": "dictionary", "expect": "giảm nhẹ"},
+  {"question": "abundant nghĩa là gì?", "kind": "dictionary", "expect": "dồi dào"},
+  {"question": "nghĩa của từ mitigates", "kind": "dictionary", "expect": "giảm nhẹ"},
+  {"question": "abundant là gì", "kind": "dictionary", "expect": "dồi dào"},
+
+  {"question": "Thời tiết Hà Nội hôm nay thế nào?", "kind": "unknown"},
+  {"question": "Viết giúp tôi hàm sắp xếp mảng bằng Java", "kind": "unknown"},
+  {"question": "Lệ phí thi IELTS năm nay là bao nhiêu tiền?", "kind": "unknown"},
+  {"question": "Đăng ký thi TOEIC ở đâu?", "kind": "unknown"}
+]

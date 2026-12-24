@@ -1,0 +1,1163 @@
+[
+    {
+        "code": "F-L1",
+        "notes": [
+            "Trong Part 1, người nói thường đánh vần tên: \"Okafor, O, K, A, F, O, R\". Hãy ôn cách đọc 26 chữ cái, nhất là các cặp dễ nhầm: A và E, G và J, I và Y, M và N. Viết từng chữ cái ngay khi nghe, đừng đợi nghe hết tên. Nghe \"double L\" nghĩa là hai chữ L liền nhau. Cuối cùng, kiểm tra lại chính tả và viết hoa chữ cái đầu của tên."
+        ],
+        "skill": "LISTENING",
+        "title": "Nghe tên được đánh vần",
+        "topic": "Nghe nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-L2",
+        "notes": [
+            "Chi tiết quen thuộc gồm ngày tháng, giờ, giá tiền và số lượng. Trước khi nghe, nhìn câu hỏi và đoán loại thông tin: \"How many nights?\" cần một con số, \"How much?\" cần giá tiền. Ngày tháng thường đọc là \"the twelfth of June\". Giá tiền có hai phần: \"eighteen pounds fifty\" là 18.50. Ghi con số bằng chữ số để viết nhanh hơn."
+        ],
+        "skill": "LISTENING",
+        "title": "Nghe ngày, giờ và giá tiền",
+        "topic": "Nghe nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-L3",
+        "notes": [
+            "Số điện thoại thường đọc theo nhóm và \"oh\" là số 0. Viết từng chữ số ngay khi nghe, chừa chỗ nếu bạn nghe hụt rồi quay lại. Giá tiền như \"forty-five pounds\" viết là 45. Nghe kỹ cặp số dễ nhầm: 13 và 30, 15 và 50."
+        ],
+        "skill": "LISTENING",
+        "title": "Nghe số điện thoại và số lớn",
+        "topic": "Số điện thoại và địa điểm",
+        "theory": null
+    },
+    {
+        "code": "F-L4",
+        "notes": [
+            "Nghe các từ chỉ vị trí: on the ground floor, on the second floor, next to, behind, near. Khi có tầng, ghi tầng với nơi: \"cafe ... second floor\". Người nói đôi khi sửa lại địa điểm, nên luôn ghi nơi được chốt sau cùng."
+        ],
+        "skill": "LISTENING",
+        "title": "Nghe địa điểm và vị trí",
+        "topic": "Số điện thoại và địa điểm",
+        "theory": null
+    },
+    {
+        "code": "F-L5",
+        "notes": [
+            "Lịch ngày có nhiều giờ: mở cửa, bắt đầu, kết thúc, chuyến cuối. Ghi giờ cùng hoạt động bằng một từ khóa (\"feeding 11\"). Chú ý \"but\" và \"last\": \"opens at nine thirty, but feeding starts at eleven\" cho hai giờ khác nhau."
+        ],
+        "skill": "LISTENING",
+        "title": "Nghe lịch trong ngày",
+        "topic": "Lịch trong ngày và ý chính",
+        "theory": null
+    },
+    {
+        "code": "F-L6",
+        "notes": [
+            "Ý chính trả lời câu hỏi: người nói muốn thông báo, hỏi hay nhờ gì? Đừng cố ghi mọi chi tiết, hãy nghe câu đầu và câu cuối. Các chi tiết (ngày, tên, giờ) hỗ trợ ý chính. Chọn đáp án bao quát cả đoạn, không chỉ một chi tiết."
+        ],
+        "skill": "LISTENING",
+        "title": "Nghe ý chính",
+        "topic": "Lịch trong ngày và ý chính",
+        "theory": null
+    },
+    {
+        "code": "F-R1",
+        "notes": [
+            "Khi đọc một đoạn ngắn, hãy hỏi: đoạn này viết về cái gì? Câu đầu và tiêu đề thường cho biết chủ đề. Các câu sau thêm chi tiết: ai, khi nào, ở đâu, bao nhiêu. Đừng dừng lại ở từ mới: đọc hết câu, rồi đoán nghĩa từ các từ xung quanh. Trả lời câu hỏi chủ đề trước, sau đó mới tìm chi tiết."
+        ],
+        "skill": "READING",
+        "title": "Đọc đoạn ngắn và tìm chủ đề",
+        "topic": "Đọc nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-R2",
+        "notes": [
+            "Biển báo ngắn nên chỉ cần tìm động từ chính: \"No running\" là cấm, \"Please shower\" là nhờ làm, \"must\" là bắt buộc. Chú ý con số (under eight, 15 minutes). Hỏi: biển này yêu cầu hoặc cấm điều gì?"
+        ],
+        "skill": "READING",
+        "title": "Đọc biển báo và thông báo",
+        "topic": "Biển báo, thông báo và lịch",
+        "theory": null
+    },
+    {
+        "code": "F-R3",
+        "notes": [
+            "Với bảng giờ và giá, đọc tiêu đề từng dòng trước. Gạch chân giờ và giá liên quan đến câu hỏi. Chú ý đơn vị: pm là buổi chiều tối, pence nhỏ hơn pound. Đừng nhầm ngày mở cửa với ngày đóng cửa."
+        ],
+        "skill": "READING",
+        "title": "Đọc lịch, giờ mở cửa và giá",
+        "topic": "Biển báo, thông báo và lịch",
+        "theory": null
+    },
+    {
+        "code": "F-R4",
+        "notes": [
+            "Mỗi từ để hỏi tìm một loại thông tin: Who là người, When là thời gian, Where là nơi chốn, What là vật hoặc việc. Gạch chân từ để hỏi, rồi tìm trong đoạn từ cùng loại: tên riêng cho Who, giờ hoặc ngày cho When, địa danh cho Where."
+        ],
+        "skill": "READING",
+        "title": "Tìm chi tiết: ai, khi nào, ở đâu",
+        "topic": "Đọc nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-R5",
+        "notes": [
+            "Khi đọc tin nhắn, tìm ba điều: ai viết cho ai, người viết muốn gì (can we, please, I can't) và khi nào. Câu cuối thường là yêu cầu: \"Please tell me if...\" nghĩa là người viết đang chờ trả lời."
+        ],
+        "skill": "READING",
+        "title": "Đọc tin nhắn và email ngắn",
+        "topic": "Tin nhắn, email và quảng cáo",
+        "theory": null
+    },
+    {
+        "code": "F-R6",
+        "notes": [
+            "Quảng cáo có giá, điều kiện và cách liên hệ. Tìm số tiền và xem nó đã gồm gì (\"including\"). Chú ý điều cấm (No smoking) và cách liên hệ: số điện thoại, giờ gọi. Hỏi: đây có đúng thứ tôi cần không?"
+        ],
+        "skill": "READING",
+        "title": "Đọc quảng cáo",
+        "topic": "Tin nhắn, email và quảng cáo",
+        "theory": null
+    },
+    {
+        "code": "F-W1",
+        "notes": [
+            "Muốn viết được câu, bạn cần một vốn từ thông dụng: gia đình (parents, brother), công việc (office, manager), mua sắm (price, cheap, expensive), đi lại (bus, ticket, station). Học từ theo nhóm chủ đề và luôn học kèm một câu ví dụ. Chú ý từ hay dùng sai: \"borrow\" là mượn, \"lend\" là cho mượn; \"fun\" là vui, \"funny\" là buồn cười."
+        ],
+        "skill": "WRITING",
+        "title": "Từ vựng thông dụng hằng ngày",
+        "topic": "Câu, từ vựng và đoạn văn nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-W2",
+        "notes": [
+            "Câu tiếng Anh cơ bản có trật tự: chủ ngữ + động từ + tân ngữ hoặc bổ ngữ. \"My sister works in a hospital.\" Mỗi câu cần một động từ chia đúng: chủ ngữ số ít ở hiện tại đơn thêm -s (she works). Tính từ đứng sau \"be\" (The room is small) hoặc trước danh từ (a small room). Không bỏ \"be\": viết \"He is tired\", không viết \"He tired\"."
+        ],
+        "skill": "WRITING",
+        "title": "Mẫu câu cơ bản",
+        "topic": "Câu, từ vựng và đoạn văn nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-W3",
+        "notes": [
+            "Một đoạn văn đơn giản có ba phần. Câu chủ đề nói đoạn văn viết về gì: \"I like living in my town.\" Hai hoặc ba câu hỗ trợ đưa lý do hoặc ví dụ, nối bằng \"and\", \"but\", \"because\". Câu kết nhắc lại ý chính bằng cách khác. Mọi câu phải nói về cùng một ý; câu lạc đề làm đoạn văn rời rạc."
+        ],
+        "skill": "WRITING",
+        "title": "Viết đoạn văn đơn giản",
+        "topic": "Câu, từ vựng và đoạn văn nền tảng",
+        "theory": null
+    },
+    {
+        "code": "F-W4",
+        "notes": [
+            "Câu hỏi hiện tại dùng do/does: \"Do you like tea?\", \"Does she work here?\". Phủ định dùng don't/doesn't + động từ nguyên mẫu: \"He doesn't like tea\". Với be, đảo vị trí: \"Is he tired?\", \"He isn't tired\". Từ để hỏi (what, where, when) đứng đầu câu."
+        ],
+        "skill": "WRITING",
+        "title": "Câu hỏi và phủ định",
+        "topic": "Câu hỏi, phủ định và quá khứ đơn",
+        "theory": null
+    },
+    {
+        "code": "F-W5",
+        "notes": [
+            "Quá khứ đơn kể việc đã xong. Động từ có quy tắc thêm -ed (walk → walked); động từ bất quy tắc thường gặp phải nhớ: go → went, have → had, see → saw, buy → bought. Phủ định và câu hỏi dùng did + nguyên mẫu: \"I didn't go\", \"Did you go?\"."
+        ],
+        "skill": "WRITING",
+        "title": "Quá khứ đơn",
+        "topic": "Câu hỏi, phủ định và quá khứ đơn",
+        "theory": null
+    },
+    {
+        "code": "F-W6",
+        "notes": [
+            "Một tin nhắn ngắn có ba phần: lời chào (\"Hi Sam,\"), nội dung (một đến ba câu: mục đích, thời gian, nơi chốn) và lời kết (\"See you on Friday!\"). Dùng câu đơn giản, đúng thì: kể việc đã xảy ra bằng quá khứ đơn, đề nghị bằng \"Can we...?\" hoặc \"Shall we...?\"."
+        ],
+        "skill": "WRITING",
+        "title": "Viết tin nhắn ngắn",
+        "topic": "Viết tin nhắn ngắn",
+        "theory": null
+    },
+    {
+        "code": "G50-1",
+        "notes": [
+            "Mạo từ: dùng \"a/an\" với danh từ đếm được số ít nhắc lần đầu, \"the\" khi người đọc đã biết vật đó hoặc chỉ có một (the sun). Danh từ không đếm được (information, advice) không dùng \"a\" và không thêm -s. Hòa hợp chủ ngữ – động từ: động từ theo chủ ngữ chính, không theo danh từ gần nhất. \"The number of students is rising\" (chủ ngữ là \"number\"), còn \"A number of students are late\". \"Everyone\", \"each\" đi với động từ số ít."
+        ],
+        "skill": "WRITING",
+        "title": "Mạo từ và hòa hợp chủ ngữ – động từ",
+        "topic": "Ngữ pháp nền cho IELTS",
+        "theory": null
+    },
+    {
+        "code": "G50-2",
+        "notes": [
+            "So sánh hơn: tính từ ngắn thêm -er (cheaper), tính từ dài dùng \"more\" (more expensive), kèm \"than\". So sánh nhất: \"the cheapest\", \"the most expensive\". Bất quy tắc: good – better – best, bad – worse – worst. Câu bị động dùng \"be + quá khứ phân từ\" khi người làm không quan trọng: \"The bridge was built in 1990.\" Bị động rất hay gặp khi mô tả quy trình và số liệu trong Writing Task 1."
+        ],
+        "skill": "WRITING",
+        "title": "So sánh và câu bị động",
+        "topic": "Ngữ pháp nền cho IELTS",
+        "theory": null
+    },
+    {
+        "code": "G50-3",
+        "notes": [
+            "Từ nối chỉ quan hệ giữa các ý: thêm ý (also, in addition), đối lập (but, however), nguyên nhân (because, since), kết quả (so, therefore). \"However\" và \"therefore\" thường đứng đầu câu, sau đó là dấu phẩy. Câu phức gồm một mệnh đề chính và một mệnh đề phụ bắt đầu bằng although, because, when, if: \"Although it was raining, we went out.\" Mệnh đề phụ không đứng một mình thành câu."
+        ],
+        "skill": "WRITING",
+        "title": "Từ nối và câu phức",
+        "topic": "Ngữ pháp nền cho IELTS",
+        "theory": null
+    },
+    {
+        "code": "G50-4",
+        "notes": [
+            "Mệnh đề quan hệ bổ sung thông tin cho danh từ: \"who\" cho người, \"which\" cho vật, \"where\" cho nơi chốn, \"whose\" chỉ sở hữu. \"That\" thay được cho who/which trong mệnh đề xác định. \"The teacher who helped me is retired.\" Khi mệnh đề chỉ thêm thông tin phụ, đặt nó giữa hai dấu phẩy và không dùng \"that\": \"Hue, which is in central Vietnam, is famous for its old citadel.\""
+        ],
+        "skill": "WRITING",
+        "title": "Mệnh đề quan hệ",
+        "topic": "Ngữ pháp nền cho IELTS",
+        "theory": null
+    },
+    {
+        "code": "L1",
+        "notes": [
+            "Câu chủ đề (topic sentence) nêu ý mà cả đoạn triển khai. Trong bài IELTS nó thường là câu đầu đoạn, đôi khi là câu thứ hai sau một câu dẫn. Mẹo: thử bỏ câu đó đi. Nếu đoạn văn mất ý chung thì đó là câu chủ đề.",
+            "Luyện thêm với đoạn C và D."
+        ],
+        "skill": "READING",
+        "title": "Câu chủ đề nằm ở đâu",
+        "topic": "Bài mẫu IELTS Reading",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Tìm câu chủ đề (topic sentence) của một đoạn văn IELTS.\n2. Phân biệt câu chủ đề với câu dẫn và câu triển khai.\n3. Dùng câu chủ đề để đoán nhanh ý của cả đoạn.\n\n## Key Points\n\n- **Vị trí thường gặp:** câu đầu đoạn; đôi khi là câu thứ hai, sau một câu dẫn.\n- **Dấu hiệu:** câu khái quát, không chứa số liệu hay ví dụ cụ thể.\n- **Mẹo kiểm tra:** thử bỏ câu đó đi. Nếu đoạn văn mất ý chung thì đó là câu chủ đề.\n\n## Vocabulary Core\n\n| Từ | Nghĩa |\n| --- | --- |\n| topic sentence | câu chủ đề |\n| supporting detail | chi tiết bổ trợ |\n| generalisation | sự khái quát |\n\n## Collocations\n\n- state the main idea\n- support an argument\n- skim a paragraph\n\n> **IELTS Note:** Đọc câu chủ đề của từng đoạn trước khi đọc kỹ giúp bạn làm nhanh dạng Matching Headings."
+    },
+    {
+        "code": "L2",
+        "notes": [
+            "Ý chính của cả bài là điều mọi đoạn cùng góp vào. Đọc câu chủ đề của từng đoạn rồi tìm điểm chung. Mẹo: Đáp án đúng thường khái quát; đáp án bẫy chỉ đúng với một đoạn."
+        ],
+        "skill": "READING",
+        "title": "Ý chính của cả bài",
+        "topic": "Bài mẫu IELTS Reading",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Xác định ý chính (main idea) của cả một bài đọc IELTS.\n2. Phân biệt ý chính của cả bài với ý chính của một đoạn.\n3. Loại nhanh các phương án chỉ đúng với một chi tiết.\n\n## Cách làm từng bước\n\n1. **Đọc tiêu đề và đoạn mở:** đoạn đầu thường giới thiệu vấn đề mà cả bài bàn tới.\n2. **Đọc câu chủ đề của từng đoạn:** ghi 2–3 từ khóa cho mỗi đoạn.\n3. **Tìm điểm chung:** ý chính là điều mọi đoạn cùng góp vào, kể cả đoạn phản biện ở cuối.\n4. **Kiểm tra phương án:** đáp án đúng phải khớp với tất cả các đoạn, không chỉ một đoạn.\n\n## Ví dụ\n\n*A. Cycling to work saves money on fuel. B. Riders are fitter and take fewer sick days. C. Fewer cars mean less traffic in the city centre.*\n\nBa đoạn nói về chi phí, sức khỏe và giao thông → ý chính: **the benefits of cycling to work**. Phương án \"Cycling reduces traffic\" chỉ đúng với đoạn C nên là bẫy.\n\n## Lỗi thường gặp\n\n- Chọn đáp án chỉ khớp đoạn đầu hoặc đoạn cuối.\n- Chọn phương án có con số hay tên riêng: đó thường là chi tiết, không phải ý chính.\n- Bỏ qua đoạn bắt đầu bằng \"However\" hay \"Not everyone agrees\": ý chính phải bao cả mặt hạn chế.\n\n> **IELTS Note:** Với câu \"What is the writer's main purpose?\" hay \"Choose the best title\", hãy làm sau cùng, khi bạn đã nắm ý của từng đoạn."
+    },
+    {
+        "code": "L3",
+        "notes": [
+            "Ý chính là nhận định chung. Chi tiết là số liệu, ví dụ, tên riêng, kết quả nghiên cứu dùng để chứng minh. Mẹo: Hỏi: câu này trả lời \"điều gì\" hay \"bằng chứng nào\"?"
+        ],
+        "skill": "READING",
+        "title": "Ý chính hay chi tiết?",
+        "topic": "Bài mẫu IELTS Reading",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Phân biệt câu nêu ý chính (main idea) với chi tiết bổ trợ (supporting detail).\n2. Nhận ra dấu hiệu của chi tiết: số liệu, ví dụ, tên riêng, kết quả nghiên cứu.\n3. Dùng chi tiết để kiểm tra lại ý chính bạn đã chọn.\n\n## Cách làm từng bước\n\n1. Đọc cả đoạn và tìm câu khái quát nhất.\n2. Hỏi: câu này trả lời **\"điều gì\"** (ý chính) hay **\"bằng chứng nào\"** (chi tiết)?\n3. Tìm dấu hiệu của chi tiết: con số, %, tên thành phố, \"for example\", \"a study found\", \"as a result\".\n4. Thử bỏ câu đó đi: nếu đoạn vẫn giữ được ý chung, câu đó là chi tiết.\n\n## Dấu hiệu nhận biết\n\n| Ý chính | Chi tiết |\n| --- | --- |\n| câu khái quát, thường ngắn | số liệu, ngày tháng, phần trăm |\n| hay ở đầu đoạn | ví dụ: for instance, such as |\n| các câu khác chứng minh cho nó | tên người, nơi chốn, nghiên cứu |\n\n## Ví dụ\n\n*Green roofs help cities manage rain. One roof in Toronto holds 60% of the rainfall that lands on it.*\n\nCâu 1 là ý chính (nhận định chung). Câu 2 là chi tiết: có tên thành phố và con số để chứng minh câu 1.\n\n## Lỗi thường gặp\n\n- Lấy chi tiết gây ấn tượng (một con số lớn) làm ý chính.\n- Nghĩ rằng câu đầu đoạn luôn là ý chính: đôi khi đó chỉ là câu dẫn.\n\n> **IELTS Note:** Matching Headings cần ý chính, còn Matching Information cần chi tiết; phân biệt hai loại này giúp bạn làm đúng cả hai dạng."
+    },
+    {
+        "code": "L4",
+        "notes": [
+            "Tiêu đề phải khớp ý chính của cả đoạn, không phải một chi tiết trong đoạn. Tìm câu chủ đề trước, rồi chọn tiêu đề diễn đạt lại nó."
+        ],
+        "skill": "READING",
+        "title": "Dạng Matching Headings",
+        "topic": "Bài mẫu IELTS Reading",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Hiểu yêu cầu của dạng Matching Headings.\n2. Chọn tiêu đề khớp với ý chính của cả đoạn.\n3. Tránh bẫy trùng từ và bẫy chi tiết.\n\n## Cách làm từng bước\n\n1. **Đọc danh sách heading** và gạch chân từ khóa chính của mỗi heading.\n2. **Đọc câu đầu và câu cuối** của mỗi đoạn để nắm ý chung.\n3. **Chọn heading diễn đạt lại ý đó** bằng từ khác (paraphrase).\n4. **Làm đoạn dễ trước**, loại dần các heading đã dùng. Danh sách luôn có heading thừa.\n\n## Ví dụ\n\n*Building a green roof can cost twice as much as a normal roof, and owners must also pay for regular care.*\n\nHeadings: (i) Financial barriers (ii) A German example (iii) Plants that need little water.\n\n→ Chọn **(i)**: \"cost\" và \"pay\" được khái quát thành \"financial\". (ii) và (iii) không nói về cả đoạn.\n\n## Lỗi thường gặp\n\n- Chọn heading vì có một từ trùng với đoạn văn.\n- Chọn heading chỉ khớp một ví dụ hoặc một con số trong đoạn.\n- Đọc từng câu thật kỹ ngay từ đầu nên hết thời gian.\n\n## Collocations\n\n- match a heading to a paragraph\n- sum up a paragraph\n- rule out an option\n\n> **IELTS Note:** Số heading luôn nhiều hơn số đoạn. Heading đúng thường là paraphrase của câu chủ đề, hiếm khi lặp nguyên từ của bài."
+    },
+    {
+        "code": "L50-1",
+        "notes": [
+            "Trong hội thoại đặt chỗ, người nói thường đổi ý: tour cũ đã ngừng, ngày đầu tiên đã kín chỗ, số người tăng thêm. Đáp án là thông tin được chốt cuối cùng, không phải thông tin nghe đầu tiên. Chú ý các từ báo hiệu \"I'm afraid\", \"actually\", \"but\", \"so\". Nghe hết câu rồi mới viết."
+        ],
+        "skill": "LISTENING",
+        "title": "Hội thoại đặt chỗ: ghi thông tin được chốt",
+        "topic": "Hội thoại hằng ngày (Part 1)",
+        "theory": null
+    },
+    {
+        "code": "L50-2",
+        "notes": [
+            "Trước khi nghe, bạn có khoảng 30 giây để đọc câu hỏi. Với mỗi chỗ trống, hãy đoán loại thông tin: một ngày (\"free from the ___\"), một con số (\"___ bedrooms\"), một giá tiền, hay một danh từ chỉ nơi chốn. Đoán trước giúp bạn nhận ra đáp án khi nó xuất hiện, kể cả khi người nói nhắc một thông tin khác trước rồi mới sửa lại."
+        ],
+        "skill": "LISTENING",
+        "title": "Đoán trước loại thông tin cần nghe",
+        "topic": "Đoán trước đáp án khi nghe",
+        "theory": null
+    },
+    {
+        "code": "L50-3",
+        "notes": [
+            "Form hỏi theo thứ tự: tên, công ty, email. Viết đúng chính tả những gì được đánh vần và nghe \"double L\" nghĩa là hai chữ L. Email thường có tên rồi số, và \"eighty-eight\" viết là 88. Nếu người nói tự sửa (\"sorry, J, A, Y, E\"), hãy ghi lại bản sửa."
+        ],
+        "skill": "LISTENING",
+        "title": "Điền form quen thuộc",
+        "topic": "Điền form và số liệu",
+        "theory": null
+    },
+    {
+        "code": "L50-4",
+        "notes": [
+            "Chú ý số có đuôi -teen và -ty (fifteen và fifty), năm (\"sixteen sixty-one\" là 1661) và đơn vị: kilometre, minute, per cent. Ghi chữ số ngay và kèm đơn vị. Khi nghe \"almost half\" hoặc \"under three kilometres\" hãy chú ý từ giới hạn."
+        ],
+        "skill": "LISTENING",
+        "title": "Số, đơn vị và phần trăm",
+        "topic": "Điền form và số liệu",
+        "theory": null
+    },
+    {
+        "code": "L50-5",
+        "notes": [
+            "Đọc ba đáp án trước khi nghe. Người nói thường nhắc cả ba rồi chọn một: \"We are not a vet's practice\", \"we depend on donations\". Nghe từ đồng nghĩa và các từ gạt bỏ (not, but, instead). Đáp án đúng thường được nói sau khi người nói sửa hoặc giải thích."
+        ],
+        "skill": "LISTENING",
+        "title": "Trắc nghiệm khi nghe",
+        "topic": "Trắc nghiệm và ý kiến",
+        "theory": null
+    },
+    {
+        "code": "L50-6",
+        "notes": [
+            "Ý kiến thường đi với lời khen rồi góp ý: \"your introduction is very clear ... but the conclusion is too short\". Từ báo hiệu: \"I am afraid\", \"you should\", \"excellent but\". Hỏi: người nói hài lòng với phần nào và muốn đổi gì. Đáp án là điều người nói nói về chính bài đó."
+        ],
+        "skill": "LISTENING",
+        "title": "Nhận ra ý kiến người nói",
+        "topic": "Trắc nghiệm và ý kiến",
+        "theory": null
+    },
+    {
+        "code": "L50-7",
+        "notes": [
+            "Khi nghe mô tả tòa nhà, bắt đầu từ điểm người nói bắt đầu (on the ground floor) rồi đi theo thứ tự. Ghi tên khu vực kèm vị trí. Chú ý các tín hiệu: next to, behind, upstairs, at the end of. Đừng nhầm khu vực mới với khu vực vừa nói."
+        ],
+        "skill": "LISTENING",
+        "title": "Vị trí trong tòa nhà",
+        "topic": "Bản đồ và bài nói ngắn",
+        "theory": null
+    },
+    {
+        "code": "L50-8",
+        "notes": [
+            "Khi ghi chú bài nói, chỉ ghi từ khóa và con số. Ví dụ \"50,000 bees, 1 queen, 2,000 eggs a day\". Dùng ký hiệu ngắn và để chỗ để sửa. Người nói thường chia bài thành các ý: số lượng, nhiệm vụ, cách hoạt động. Đừng viết cả câu."
+        ],
+        "skill": "LISTENING",
+        "title": "Ghi chú bài nói ngắn",
+        "topic": "Bản đồ và bài nói ngắn",
+        "theory": null
+    },
+    {
+        "code": "L60-1",
+        "notes": [
+            "Dạng điền form và ghi chú yêu cầu bạn viết đúng từ nghe được, thường không quá một hoặc hai từ. Đọc tiêu đề các dòng ghi chú để biết bài nói đi theo thứ tự nào. Chú ý thông tin bị loại: \"the roof was repaired, but the biggest change is the climbing wall\". Viết đúng chính tả và số; đáp án sai chính tả bị tính là sai."
+        ],
+        "skill": "LISTENING",
+        "title": "Điền form và ghi chú",
+        "topic": "Điền form và nhận biết từ dẫn ý",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Hoàn thành form, ghi chú và bảng (note completion) khi nghe.\n2. Dùng tiêu đề ghi chú để theo dõi thứ tự bài nói.\n3. Nhận ra thông tin bị loại hoặc bị thay thế.\n\n## Cách làm từng bước\n\n1. **Đọc tiêu đề và các dòng ghi chú:** chúng cho biết bài nói đi theo thứ tự nào.\n2. **Đoán từ loại và loại thông tin** cho mỗi chỗ trống: danh từ, số, ngày, tên.\n3. **Nghe từ khóa của tiêu đề** để biết bài nói đã chuyển sang phần nào.\n4. **Chú ý thông tin bị loại:** *\"The roof was repaired, but the biggest change is the climbing wall.\"*\n5. **Viết đúng chính tả và giới hạn số từ** (thường ONE WORD AND/OR A NUMBER).\n\n## Ví dụ\n\nGhi chú: *Biggest change at the sports centre: ______*\n\nBài nghe: *\"We've repaired the roof, but the biggest change is the new climbing wall.\"* → **climbing wall** (nếu được hai từ).\n\n## Dạng ghi chú hay gặp\n\n| Dòng ghi chú | Cần nghe |\n| --- | --- |\n| Opening hours: ___ | giờ |\n| Cost: £___ | số |\n| Bring: ___ | danh từ |\n\n## Lỗi thường gặp\n\n- Ghi \"roof\" vì nghe trước.\n- Viết sai chính tả từ quen thuộc.\n\n> **IELTS Note:** Đáp án sai chính tả bị tính là sai; dành 30 giây cuối mỗi phần để kiểm tra lại."
+    },
+    {
+        "code": "L60-2",
+        "notes": [
+            "Người nói dùng từ dẫn ý (signposting) để báo ý tiếp theo: \"First\", \"Later\", \"In winter\" (thời gian), \"also\" (thêm ý), \"but\", \"on the other hand\" (đối lập), \"The main drawback is\" (nhược điểm). Nghe được các từ này giúp bạn biết mình đang ở câu hỏi nào và không bị lạc. Khi nghe \"but\" hoặc \"however\", thông tin quan trọng thường nằm ngay sau đó."
+        ],
+        "skill": "LISTENING",
+        "title": "Từ dẫn ý trong bài nói",
+        "topic": "Điền form và nhận biết từ dẫn ý",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nhận ra từ dẫn ý (signposting) trong bài nói và bài giảng.\n2. Dùng từ dẫn ý để biết mình đang ở câu hỏi nào.\n3. Bắt thông tin quan trọng sau từ đối lập.\n\n## Từ dẫn ý theo chức năng\n\n| Chức năng | Ví dụ |\n| --- | --- |\n| thời gian, thứ tự | first, later, after that, in winter |\n| thêm ý | also, in addition, another thing |\n| đối lập | but, however, on the other hand |\n| nhược điểm, ưu điểm | the main drawback is, the advantage is |\n| kết luận | so, to sum up |\n\n## Cách làm từng bước\n\n1. Đọc câu hỏi, đoán từ dẫn ý có thể mở đầu mỗi ý: câu hỏi về \"drawback\" → chờ *the main problem / the downside*.\n2. Khi nghe từ dẫn ý, chuyển sự chú ý sang câu hỏi tương ứng.\n3. Sau *but, however*, thông tin quan trọng hay đáp án thường xuất hiện ngay.\n\n## Ví dụ\n\n*\"The new library is bright and spacious. The main drawback, however, is the noise from the road.\"*\n\nCâu hỏi: *What is the main disadvantage?* → **the noise**.\n\n## Lỗi thường gặp\n\n- Bỏ lỡ từ dẫn ý nên ghi nhầm câu hỏi.\n- Ghi ưu điểm khi đề hỏi nhược điểm.\n\n> **IELTS Note:** Part 4 Listening là bài giảng không có nghỉ giữa chừng; từ dẫn ý là cách duy nhất để biết bài chuyển sang ý mới."
+    },
+    {
+        "code": "L65-1",
+        "notes": [
+            "Ở band 6.5, người nói thường nêu một chi tiết rồi sửa lại, hoặc nêu lý do bằng cách diễn đạt khác. Ghi lại thông tin cuối cùng và nghe câu trả lời cho câu hỏi \"vì sao\" thay vì chỉ bắt từ khóa."
+        ],
+        "skill": "LISTENING",
+        "title": "Chi tiết bị sửa và mục đích người nói",
+        "topic": "Thông tin bị sửa và mục đích người nói",
+        "theory": null
+    },
+    {
+        "code": "L70-1",
+        "notes": [
+            "Dạng bản đồ yêu cầu bạn theo người nói đi qua một tòa nhà hay khu vực. Trước khi nghe, xác định điểm xuất phát (As you come in...) và hướng: on the left/right, straight ahead, through the double doors, upstairs, behind, down the corridor. Theo dõi từng bước một, vì người nói đi theo thứ tự. Cẩn thận với thông tin sửa lại: \"workshops are held in the main hall, not in the studio\"."
+        ],
+        "skill": "LISTENING",
+        "title": "Bản đồ và vị trí",
+        "topic": "Bản đồ và thái độ nhiều người nói",
+        "theory": null
+    },
+    {
+        "code": "L70-2",
+        "notes": [
+            "Trong Part 3, hai sinh viên và một giảng viên bàn kế hoạch. Câu hỏi thường hỏi ai đề xuất điều gì, ai đồng ý và vì sao người khác phản đối. Chú ý cách đồng ý (\"That makes sense\", \"True\") và cách phản đối nhẹ (\"I would...\", \"Actually, I did a similar one\"). Đáp án thường là ý kiến được chốt sau khi trao đổi, không phải đề xuất đầu tiên."
+        ],
+        "skill": "LISTENING",
+        "title": "Ý kiến và thái độ của nhiều người nói",
+        "topic": "Bản đồ và thái độ nhiều người nói",
+        "theory": null
+    },
+    {
+        "code": "L80-1",
+        "notes": [
+            "Người nói ở band 8 thường không nói thẳng \"bạn sai\". Giảng viên khen trước rồi lưu ý: \"A third is the figure usually quoted. Be careful to say where it comes from\" nghĩa là số liệu có thể bị nghi ngờ. \"Do check that...\" là một lời nhắc có lo ngại thật. Chú ý cấu trúc \"I do have one concern, though\" và các từ \"though\", \"but\", \"careful\": ý chính nằm ở đó."
+        ],
+        "skill": "LISTENING",
+        "title": "Hàm ý trong lời khuyên và nhận xét",
+        "topic": "Hàm ý và giọng điệu người nói",
+        "theory": null
+    },
+    {
+        "code": "L80-2",
+        "notes": [
+            "Part 4 là một bài giảng không ngắt quãng, nhiều số liệu và quan hệ nhân quả. Giảng viên báo cấu trúc: \"Let me begin with\", \"So what do...\", \"Of course\", \"To sum up\". Ghi chú theo khung: ý chính, số liệu, ví dụ. Phân biệt ý chính với ví dụ minh họa: thí nghiệm cốc cà phê là bằng chứng, không phải kết luận. Câu \"My advice is...\" ở cuối thường là đáp án."
+        ],
+        "skill": "LISTENING",
+        "title": "Theo kịp bài giảng dày thông tin",
+        "topic": "Bài giảng tốc độ cao (Part 4)",
+        "theory": null
+    },
+    {
+        "code": "LS1",
+        "notes": [
+            "Dạng form completion: đọc trước các chỗ trống và đoán loại thông tin cần nghe (tên, ngày, số tiền, số điện thoại). Mẹo: Tên riêng thường được đánh vần từng chữ. Viết đúng chính tả: sai một chữ là sai cả câu."
+        ],
+        "skill": "LISTENING",
+        "title": "Điền form khi nghe gọi điện",
+        "topic": "Bài mẫu IELTS Listening",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Đoán trước loại thông tin cần điền vào form (tên, ngày, số, địa chỉ).\n2. Nghe và ghi đúng tên được đánh vần, số điện thoại, số tiền.\n3. Tránh mất điểm vì sai chính tả hoặc sai định dạng.\n\n## Cách làm từng bước\n\n1. **Trước khi nghe:** đọc tiêu đề form và từng dòng, ghi chú loại thông tin: *name → chữ cái, fee → số + £*.\n2. **Trong khi nghe:** bài nói đi theo thứ tự form. Nghe từ khóa của dòng tiếp theo để không bị lạc.\n3. **Tên riêng** thường được đánh vần: viết từng chữ cái ngay khi nghe.\n4. **Sau khi nghe:** kiểm tra chính tả, chữ hoa và giới hạn số từ.\n\n## Ví dụ\n\n*\"My surname's Carter, that's C, A, R, T, E, R. The course fee is fifteen pounds a week.\"*\n\n→ Name: **Carter**. Fee: **£15**.\n\n## Cách đọc số dễ nhầm\n\n| Nghe | Viết |\n| --- | --- |\n| fifteen / fifty | 15 / 50 (nhấn âm cuối ở -teen) |\n| double three | 33 |\n| oh (trong số điện thoại) | 0 |\n\n## Lỗi thường gặp\n\n- Nhầm fifteen và fifty.\n- Ghi thông tin người nói vừa sửa lại: *\"It's Monday… no, sorry, Tuesday\"* → Tuesday.\n- Sai một chữ trong tên: cả câu bị tính sai.\n\n> **IELTS Note:** Part 1 Listening thường là cuộc gọi đặt chỗ hoặc đăng ký. Đây là phần dễ lấy điểm nhất nếu bạn viết đúng chính tả."
+    },
+    {
+        "code": "LS2",
+        "notes": [
+            "Đáp án đúng hiếm khi lặp lại đúng từ trong bài nghe mà diễn đạt lại (paraphrase). Lựa chọn có từ giống hệt bài nghe thường là bẫy. Mẹo: Để ý câu phủ định kiểu \"not to make money, but to…\": ý chính nằm sau \"but\"."
+        ],
+        "skill": "LISTENING",
+        "title": "Bắt ý chính khi nghe nói",
+        "topic": "Bài mẫu IELTS Listening",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Bắt ý chính và mục đích của người nói.\n2. Nhận ra đáp án đã được diễn đạt lại (paraphrase).\n3. Tránh bẫy lựa chọn lặp đúng từ trong bài nghe.\n\n## Cách làm từng bước\n\n1. **Đọc câu hỏi và các lựa chọn trước**, gạch chân từ khóa, nghĩ sẵn từ đồng nghĩa.\n2. **Nghe cả ý**, không chỉ nghe một từ: người nói thường nhắc tới nhiều lựa chọn.\n3. **Chú ý từ đổi hướng:** *but, actually, in fact, however*. Ý chính thường nằm sau các từ này.\n4. **Loại dần:** lựa chọn bị người nói phủ định hoặc chỉ nhắc qua là sai.\n\n## Ví dụ\n\n*\"We didn't open the garden to make money, but to bring neighbours together.\"*\n\nCâu hỏi: *Why was the garden opened?* → **to bring neighbours together**. \"Make money\" có trong bài nhưng bị phủ định.\n\n## Paraphrase hay gặp\n\n| Bài nghe | Lựa chọn |\n| --- | --- |\n| bring neighbours together | build a sense of community |\n| it didn't cost a penny | it was free |\n| hardly anyone came | attendance was low |\n\n## Lỗi thường gặp\n\n- Chọn lựa chọn vì nghe thấy đúng từ đó.\n- Chọn ngay khi nghe ý đầu tiên, không chờ người nói sửa lại.\n\n> **IELTS Note:** Multiple choice trong Listening Part 2–3 kiểm tra khả năng hiểu paraphrase, không kiểm tra khả năng bắt từ."
+    },
+    {
+        "code": "PM1",
+        "notes": [
+            "Dạng Matching Information hỏi đoạn nào chứa một chi tiết, không hỏi ý chính. Gạch chân từ khóa trong câu hỏi, rồi quét từng đoạn tìm cách diễn đạt khác của từ khóa đó. Một đoạn có thể chứa nhiều đáp án, hoặc không chứa đáp án nào."
+        ],
+        "skill": "READING",
+        "title": "Quét đoạn tìm chi tiết",
+        "topic": "Tìm đoạn chứa thông tin (Matching Information)",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Hiểu yêu cầu của dạng Matching Information.\n2. Quét (scan) nhanh từng đoạn để tìm một chi tiết cụ thể.\n3. Nhận ra chi tiết đã được diễn đạt lại.\n\n## Matching Information là gì?\n\nCâu hỏi đưa một mô tả, ví dụ *\"a mention of the cost of a journey\"*, và hỏi **đoạn nào chứa chi tiết đó**. Đây không phải câu hỏi về ý chính.\n\n## Cách làm từng bước\n\n1. Gạch chân từ khóa trong mỗi câu hỏi và xác định loại thông tin: con số, lý do, ví dụ, so sánh.\n2. Đoán trước cách diễn đạt khác: *cost → price, cheaper, expensive*.\n3. Quét từng đoạn tìm cách diễn đạt đó, đọc kỹ câu chứa nó.\n4. Câu hỏi **không** theo thứ tự bài; một đoạn có thể là đáp án của nhiều câu hoặc không câu nào.\n\n## Ví dụ\n\n*A. Rents in the city centre doubled. B. Many families moved to the suburbs, where houses were cheaper.*\n\nCâu hỏi: *Which paragraph mentions the cost of homes outside the city?* → **B**: \"suburbs\" = outside the city, \"cheaper\" = cost.\n\n## Loại chi tiết hay gặp\n\n- a reason for… (lý do)\n- an example of… (ví dụ)\n- a comparison between… (so sánh)\n- a reference to a number (con số)\n\n## Lỗi thường gặp\n\n- Đi tìm ý chính của đoạn thay vì một chi tiết.\n- Đọc kỹ mọi đoạn ngay từ đầu nên hết thời gian.\n\n> **IELTS Note:** Làm Matching Information sau các câu theo thứ tự trong cùng bài: lúc đó bạn đã biết mỗi đoạn nói gì."
+    },
+    {
+        "code": "PM2",
+        "notes": [
+            "Câu hỏi hầu như không dùng lại từ của bài. Đoạn có từ giống hệt câu hỏi thường là bẫy. Hãy so nghĩa: \"stopped paying\" có thể là \"free\", \"cost\" có thể là \"cheaper\"."
+        ],
+        "skill": "READING",
+        "title": "Bẫy từ đồng nghĩa",
+        "topic": "Tìm đoạn chứa thông tin (Matching Information)",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nhận ra từ đồng nghĩa và cách diễn đạt lại giữa câu hỏi và bài đọc.\n2. Tránh bẫy trùng từ khóa.\n3. So sánh nghĩa của cả câu thay vì so từng chữ.\n\n## Vì sao có bẫy từ đồng nghĩa?\n\nNgười ra đề hầu như không dùng lại từ của bài. Đoạn văn chứa từ **giống hệt** câu hỏi thường là bẫy, còn đoạn đúng dùng từ khác cùng nghĩa.\n\n## Cách làm từng bước\n\n1. Gạch chân từ khóa trong câu hỏi.\n2. Liệt kê nhanh 2–3 cách nói khác: *stopped paying → free, no charge, without paying*.\n3. Khi thấy từ trùng trong một đoạn, đọc cả câu và hỏi: câu này có **cùng nghĩa** với câu hỏi không?\n4. Chỉ chọn khi ý của cả câu khớp.\n\n## Ví dụ\n\n*A. The museum was founded by a wealthy merchant. B. Entry has been free since 2001.*\n\nCâu hỏi: *Which paragraph mentions when visitors stopped paying?* → **B**. \"Wealthy\" ở đoạn A liên quan đến tiền nhưng không nói về vé vào cửa.\n\n## Paraphrase hay gặp\n\n| Câu hỏi | Bài đọc |\n| --- | --- |\n| a reduction | cut, fell, halved |\n| free | without paying, no charge |\n| most popular | busiest, attracts the most |\n\n## Lỗi thường gặp\n\n- Chọn theo từ trùng.\n- Bỏ qua phủ định: *not, no longer, few*.\n\n> **IELTS Note:** Paraphrase xuất hiện ở mọi dạng Reading. Học từ vựng theo nhóm đồng nghĩa giúp bạn tìm đáp án nhanh hơn."
+    },
+    {
+        "code": "PS1",
+        "notes": [
+            "Đọc câu cần hoàn thành trước, đoán loại từ còn thiếu (danh từ, động từ, số). Tìm đoạn chứa ý đó, rồi chép đúng từ trong bài, không đổi dạng."
+        ],
+        "skill": "READING",
+        "title": "Tìm từ cần điền",
+        "topic": "Hoàn thành câu (Sentence Completion)",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Đọc câu cần hoàn thành và đoán loại từ còn thiếu.\n2. Tìm đúng câu trong bài chứa thông tin cần điền.\n3. Chép đúng từ trong bài mà không đổi dạng.\n\n## Cách làm từng bước\n\n1. **Đọc câu cần hoàn thành** và xác định từ loại: sau \"a/the\" là danh từ, sau \"very\" là tính từ, sau \"to\" có thể là động từ.\n2. **Gạch chân từ khóa** để tìm phần bài tương ứng. Câu hỏi thường theo thứ tự bài.\n3. **Đọc kỹ câu trong bài**, so sánh với câu cần hoàn thành; câu hỏi thường diễn đạt lại.\n4. **Chép đúng từ trong bài**, rồi đọc lại cả câu để kiểm tra ngữ pháp.\n\n## Ví dụ\n\nBài: *\"The castle was rebuilt in stone after the fire of 1450.\"*\n\nCâu: *After the fire, the castle was rebuilt in ______.* → **stone** (danh từ).\n\n## Đoán từ loại\n\n| Trước chỗ trống | Cần |\n| --- | --- |\n| a / an / the | danh từ |\n| very / quite | tính từ |\n| in + năm / by + số | số |\n\n## Lỗi thường gặp\n\n- Tự đổi dạng từ: bài viết *flooded* nhưng điền *flood*.\n- Điền từ đúng nghĩa nhưng không có trong bài.\n- Chép cả cụm dài khi chỉ cần một từ.\n\n> **IELTS Note:** Sentence Completion chấm đúng chính tả. Chép cẩn thận từng chữ cái từ bài đọc."
+    },
+    {
+        "code": "PS2",
+        "notes": [
+            "Đề ghi \"ONE WORD ONLY\" thì điền hai từ là sai dù đúng nghĩa. Kiểm tra số ít, số nhiều và ngữ pháp của câu sau khi điền."
+        ],
+        "skill": "READING",
+        "title": "Giới hạn số từ và dạng từ",
+        "topic": "Hoàn thành câu (Sentence Completion)",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Tuân thủ giới hạn số từ trong đề (ONE WORD ONLY, NO MORE THAN TWO WORDS).\n2. Kiểm tra số ít, số nhiều và dạng từ sau khi điền.\n3. Chọn phần cốt lõi của một cụm danh từ.\n\n## Đọc đúng giới hạn\n\n| Đề ghi | Được điền |\n| --- | --- |\n| ONE WORD ONLY | đúng 1 từ |\n| NO MORE THAN TWO WORDS | 1 hoặc 2 từ |\n| ONE WORD AND/OR A NUMBER | 1 từ, 1 số, hoặc cả hai |\n\nTừ có gạch nối (*well-known*) tính là một từ; số viết bằng chữ số tính là một số.\n\n## Cách làm từng bước\n\n1. Đọc giới hạn trước khi đọc câu hỏi.\n2. Tìm thông tin trong bài như dạng Sentence Completion.\n3. Nếu cụm trong bài dài hơn giới hạn, giữ lại danh từ chính và bỏ tính từ không cần thiết.\n4. Đọc lại câu: *several* cần danh từ số nhiều, *a* cần danh từ số ít.\n\n## Ví dụ\n\nBài: *\"The wall is made of red brick.\"* Đề: ONE WORD ONLY. *The wall is made of ______.* → **brick**. \"Red brick\" là hai từ nên sai.\n\n## Lỗi thường gặp\n\n- Điền đúng nghĩa nhưng vượt số từ.\n- Thiếu hoặc thừa đuôi -s.\n- Thêm mạo từ \"the\" làm vượt giới hạn.\n\n> **IELTS Note:** Một đáp án vượt giới hạn số từ bị tính sai hoàn toàn, dù nội dung đúng."
+    },
+    {
+        "code": "R50-1",
+        "notes": [
+            "Đọc lướt (skimming) là đọc nhanh để biết mỗi đoạn nói về gì. Hãy đọc kỹ câu đầu, liếc qua các câu giữa và chú ý từ khóa lặp lại. Mỗi đoạn thường có một ý chính: đoạn A giới thiệu, đoạn B mở rộng, đoạn C nêu vấn đề hoặc kết luận. Từ như \"however\", \"but\" báo hiệu đoạn văn đổi hướng. Viết vài chữ bên lề cho ý mỗi đoạn trước khi trả lời câu hỏi."
+        ],
+        "skill": "READING",
+        "title": "Đọc lướt tìm ý từng đoạn",
+        "topic": "Đọc lướt lấy ý đoạn",
+        "theory": null
+    },
+    {
+        "code": "R50-2",
+        "notes": [
+            "Câu hỏi trả lời ngắn yêu cầu bạn chép từ trong bài, ví dụ \"NO MORE THAN TWO WORDS\". Gạch chân từ khóa trong câu hỏi, tìm từ đó hoặc từ đồng nghĩa trong bài, rồi đọc kỹ câu chứa nó. Chép đúng chính tả, không đổi dạng từ, và đếm số từ. Con số viết bằng chữ số được tính là một từ."
+        ],
+        "skill": "READING",
+        "title": "Trả lời câu hỏi ngắn",
+        "topic": "Câu hỏi trả lời ngắn",
+        "theory": null
+    },
+    {
+        "code": "R50-3",
+        "notes": [
+            "Với trắc nghiệm một đáp án, đọc câu hỏi và ba đáp án trước, rồi tìm đoạn liên quan nhờ từ khóa. Đáp án đúng thường dùng từ đồng nghĩa, không lặp lại đúng chữ trong bài. Loại đáp án sai: nói ngược lại, thêm thông tin không có hoặc chỉ đúng một phần."
+        ],
+        "skill": "READING",
+        "title": "Câu trắc nghiệm một đáp án",
+        "topic": "Trắc nghiệm và từ thay thế",
+        "theory": null
+    },
+    {
+        "code": "R50-4",
+        "notes": [
+            "Đại từ như it, they, these, this thay cho danh từ hoặc cả ý ở câu trước. Khi gặp một từ thay thế, hãy đọc lại câu trước nó và hỏi: nó nói về cái gì? \"They\" thường là số nhiều gần nhất, \"this\" có thể là cả hành động ở câu trước."
+        ],
+        "skill": "READING",
+        "title": "Từ thay thế và đại từ",
+        "topic": "Trắc nghiệm và từ thay thế",
+        "theory": null
+    },
+    {
+        "code": "R50-5",
+        "notes": [
+            "Với dạng điền câu, đọc câu có chỗ trống và đoán từ loại cần điền (danh từ, số, tính từ). Tìm trong bài câu gần nghĩa nhất, chép đúng từ và đếm số từ theo yêu cầu. Đọc lại câu đã điền: nó phải đúng ngữ pháp và đúng nghĩa."
+        ],
+        "skill": "READING",
+        "title": "Điền từ vào câu",
+        "topic": "Điền câu, bảng và ghi chú",
+        "theory": null
+    },
+    {
+        "code": "R50-6",
+        "notes": [
+            "Bảng và ghi chú có nhiều ô nhỏ nên tìm theo thứ tự bài. Nhìn tiêu đề cột để biết loại thông tin: Day (thứ), Time (giờ), Cost (giá). Số liệu thường nằm gần tên riêng. Viết đúng số, dùng chữ số cho nhanh."
+        ],
+        "skill": "READING",
+        "title": "Điền bảng và ghi chú",
+        "topic": "Điền câu, bảng và ghi chú",
+        "theory": null
+    },
+    {
+        "code": "R50-7",
+        "notes": [
+            "Mỗi đoạn có một nhiệm vụ: giới thiệu vấn đề, đưa lý do, nêu ví dụ hoặc kết luận. Cụm \"for example\" báo ví dụ, \"therefore\" báo kết luận, \"the first ... the second ...\" báo danh sách lý do. Hỏi: đoạn này làm gì cho cả bài, không chỉ nói gì."
+        ],
+        "skill": "READING",
+        "title": "Mục đích của đoạn văn",
+        "topic": "Đọc bài dài hơn",
+        "theory": null
+    },
+    {
+        "code": "R50-8",
+        "notes": [
+            "Bài Reading có 60 phút cho ba bài, tức khoảng 20 phút một bài. Dành 2–3 phút đọc lướt, rồi làm câu hỏi theo thứ tự. Nếu một câu mất quá hai phút, đánh dấu và đi tiếp. Dành 2 phút cuối kiểm tra lại các câu đã bỏ. Đừng để trống câu nào, hãy đoán nếu hết giờ."
+        ],
+        "skill": "READING",
+        "title": "Chia thời gian cho bài đọc",
+        "topic": "Đọc bài dài hơn",
+        "theory": null
+    },
+    {
+        "code": "R60-1",
+        "notes": [
+            "Bài đọc IELTS thường có cấu trúc rõ: đoạn mở nêu vấn đề, các đoạn giữa đưa từng yếu tố hoặc lý do, đoạn cuối kết luận hoặc đưa giải pháp. Các từ \"The first factor\", \"Another reason\", \"Finally\" là bản đồ của bài. Khi làm Matching Headings, đọc câu đầu và câu cuối của đoạn, tìm ý chung chứ không chỉ một chi tiết, và loại các tiêu đề chỉ khớp một từ."
+        ],
+        "skill": "READING",
+        "title": "Skim cấu trúc bài đọc",
+        "topic": "Skim cấu trúc và hoàn thành tóm tắt",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Skim một bài đọc IELTS để nắm cấu trúc trong 2–3 phút.\n2. Dùng từ dẫn ý (signposting) làm bản đồ của bài.\n3. Định vị nhanh đoạn chứa thông tin khi làm câu hỏi.\n\n## Cấu trúc thường gặp\n\n- **Đoạn mở:** giới thiệu vấn đề hoặc chủ đề.\n- **Các đoạn giữa:** từng yếu tố, nguyên nhân hoặc lý do.\n- **Đoạn cuối:** kết luận, giải pháp hoặc dự đoán.\n\n## Cách skim từng bước\n\n1. Đọc tiêu đề và câu đầu của bài.\n2. Đọc câu đầu (và câu cuối nếu cần) của mỗi đoạn.\n3. Ghi 2–3 từ khóa bên cạnh mỗi đoạn.\n4. Chú ý từ dẫn ý: *The first factor, Another reason, In contrast, Finally*.\n\n## Ví dụ\n\n*A. Why do some children walk to school while others are driven? B. The first factor is distance… C. Another reason is safety… D. Finally, habits matter…*\n\n→ Cấu trúc: câu hỏi mở đầu + ba yếu tố. Câu hỏi về \"safety\" → đến thẳng đoạn C.\n\n## Từ dẫn ý theo chức năng\n\n| Chức năng | Từ |\n| --- | --- |\n| liệt kê | first, another, finally |\n| đối lập | however, in contrast |\n| kết luận | overall, in conclusion |\n\n## Lỗi thường gặp\n\n- Đọc kỹ mọi câu ngay từ đầu.\n- Dừng lại tra từ mới khi đang skim.\n\n> **IELTS Note:** Với 60 phút cho 40 câu, dành khoảng 3 phút skim mỗi bài giúp tiết kiệm thời gian tìm thông tin về sau."
+    },
+    {
+        "code": "R60-2",
+        "notes": [
+            "Đoạn tóm tắt viết lại bài đọc bằng từ khác, theo đúng thứ tự thông tin. Trước khi điền, đọc cả đoạn tóm tắt để nắm ý, rồi đoán từ loại cần điền: sau \"the\" là danh từ, sau \"very\" là tính từ. Tìm phần bài đọc tương ứng nhờ từ đồng nghĩa, chép đúng từ trong bài và kiểm tra ngữ pháp cả câu. Nếu đề cho danh sách từ, loại trước các từ sai từ loại."
+        ],
+        "skill": "READING",
+        "title": "Hoàn thành đoạn tóm tắt",
+        "topic": "Skim cấu trúc và hoàn thành tóm tắt",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Hoàn thành đoạn tóm tắt (summary completion) bằng từ trong bài hoặc từ danh sách.\n2. Đoán từ loại cần điền từ ngữ pháp của câu.\n3. Tìm phần bài đọc tương ứng nhờ từ đồng nghĩa.\n\n## Cách làm từng bước\n\n1. **Đọc cả đoạn tóm tắt trước** để nắm ý chung; tóm tắt thường đi theo thứ tự bài.\n2. **Đoán từ loại** cho mỗi chỗ trống: sau \"the\" là danh từ, sau \"very\" là tính từ, sau \"can\" là động từ nguyên mẫu.\n3. **Tìm phần bài tương ứng** bằng từ đồng nghĩa của các từ quanh chỗ trống.\n4. **Chép đúng từ** (nếu lấy từ bài) hoặc **loại trước từ sai từ loại** (nếu chọn từ danh sách).\n5. **Đọc lại cả câu** sau khi điền.\n\n## Ví dụ\n\nBài: *\"Mangrove forests protect coastlines from storms.\"*\n\nTóm tắt: *Mangroves shield the ______ from bad weather.* → **coastlines**. \"Protect\" = \"shield\", \"storms\" = \"bad weather\".\n\n## Hai kiểu đề\n\n| Kiểu | Lưu ý |\n| --- | --- |\n| lấy từ trong bài | đúng giới hạn số từ, chép đúng chính tả |\n| chọn từ danh sách | danh sách có từ thừa và từ cùng nghĩa nhưng sai từ loại |\n\n## Lỗi thường gặp\n\n- Điền từ không có trong bài.\n- Bỏ qua ngữ pháp: điền tính từ vào chỗ cần danh từ.\n\n> **IELTS Note:** Tiêu đề của đoạn tóm tắt cho biết nó tóm tắt phần nào của bài; đọc nó trước để không tìm sai chỗ."
+    },
+    {
+        "code": "R65-I1",
+        "notes": [
+            "A supported inference joins clues in the passage without adding outside facts. First identify the observation, then ask what it permits you to conclude. A rise after a change does not by itself prove that the change caused the rise. Preserve limits such as some, may, during the trial and among respondents. To check a paraphrase, compare who did what, the direction of any comparison and the strength of the claim. Similar words can hide a changed meaning; different words can express the same relationship. Reject an answer that turns a possibility into a certainty or a small sample into a universal rule."
+        ],
+        "skill": "READING",
+        "title": "Rút ra suy luận có căn cứ",
+        "topic": "Suy luận có căn cứ và diễn đạt lại",
+        "theory": null
+    },
+    {
+        "code": "R70-1",
+        "notes": [
+            "Ở band 7, câu hỏi hiếm khi dùng lại từ của bài. Chúng đổi cả cấu trúc: chủ động thành bị động, danh từ thành động từ, câu khẳng định thành phủ định kép. \"Regarded as a sign of laziness\" có thể thành \"seen as evidence that someone does not want to work\". Hãy so sánh ý nghĩa đầy đủ, gồm cả điều kiện (when, although) và mức độ (fewer, longer than), chứ không chỉ bắt từ khóa."
+        ],
+        "skill": "READING",
+        "title": "Paraphrase phức tạp",
+        "topic": "Paraphrase phức tạp và quan điểm tác giả",
+        "theory": null
+    },
+    {
+        "code": "R70-2",
+        "notes": [
+            "Tác giả học thuật hiếm khi khẳng định tuyệt đối. Các từ \"appear to\", \"tends to\", \"may\", \"some\", \"a significant share\" giới hạn mức độ của nhận định. Một đáp án nói \"all\", \"always\", \"proves\" thường sai vì phóng đại. Với dạng Yes/No/Not Given, câu hỏi hỏi quan điểm của tác giả, không phải sự thật: tìm \"in my view\", \"it would be wrong\", \"the more reasonable lesson\". No nghĩa là tác giả nói ngược lại, Not Given nghĩa là tác giả không bày tỏ quan điểm về điều đó."
+        ],
+        "skill": "READING",
+        "title": "Từ giảm nhẹ và quan điểm tác giả",
+        "topic": "Paraphrase phức tạp và quan điểm tác giả",
+        "theory": null
+    },
+    {
+        "code": "R80-1",
+        "notes": [
+            "Câu hỏi suy luận ở band 8 hỏi điều cả bài ngụ ý, không phải điều một câu nói. Hãy theo dõi cấu trúc lập luận: nhận định phổ biến, rồi \"a closer look complicates\", rồi điều tác giả thực sự nghĩ. Đáp án đúng thường mang giới hạn (\"alone\", \"less than assumed\"); đáp án sai thường cực đoan hoặc chỉ lặp lại quan điểm mà tác giả đang phản bác."
+        ],
+        "skill": "READING",
+        "title": "Suy luận ngụ ý toàn bài",
+        "topic": "Suy luận ngụ ý toàn bài",
+        "theory": null
+    },
+    {
+        "code": "R80-2",
+        "notes": [
+            "Bài thi Reading có 60 phút cho ba bài và 40 câu, khoảng 20 phút mỗi bài. Hãy đọc lướt toàn bài trong 2–3 phút để có bản đồ ý, rồi định vị câu trả lời bằng từ khóa khó thay thế như tên riêng, số, thuật ngữ (\"fungi\", \"fertiliser\"). Đừng dừng quá lâu ở một câu: đánh dấu, làm tiếp và quay lại sau. Đọc kỹ chỉ phần chứa đáp án."
+        ],
+        "skill": "READING",
+        "title": "Đọc nhanh dưới áp lực thời gian",
+        "topic": "Đọc nhanh dưới áp lực thời gian",
+        "theory": null
+    },
+    {
+        "code": "S55-1",
+        "notes": [
+            "Trong Part 1, giám khảo hỏi những câu quen thuộc (quê quán, công việc, sở thích).\n\nCông thức ngắn: **trả lời thẳng trước, thêm một lý do hoặc ví dụ sau**. Một câu \"Yes.\" hay \"No.\" là quá ngắn; kể cả câu chuyện dài cũng không cần thiết. Hai đến ba câu là đủ.\n\nVí dụ: \"Do you like cooking?\" → \"Yes, I do, mainly because it helps me relax after a long day at work.\""
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 1: trả lời thẳng và thêm lý do",
+        "topic": "Khung kỹ năng Speaking (B1-C1)",
+        "theory": "Trong Part 1, giám khảo hỏi những câu quen thuộc (quê quán, công việc, sở thích).\n\nCông thức ngắn: **trả lời thẳng trước, thêm một lý do hoặc ví dụ sau**. Một câu \"Yes.\" hay \"No.\" là quá ngắn; kể cả câu chuyện dài cũng không cần thiết. Hai đến ba câu là đủ.\n\nVí dụ: \"Do you like cooking?\" → \"Yes, I do, mainly because it helps me relax after a long day at work.\""
+    },
+    {
+        "code": "S6-1",
+        "notes": [
+            "Trả lời thẳng câu hỏi trước. Thêm một lý do. Thêm ví dụ ngắn.\n\nVí dụ: Yes, I love cooking, because it relaxes me. For example, I make soup at weekends."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 1: trả lời mở rộng",
+        "topic": "Speaking: Part 1, 2 và 3",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Trả lời câu hỏi Speaking Part 1 bằng 2–3 câu thay vì một từ.\n2. Mở rộng câu trả lời theo khung: trả lời thẳng → lý do → ví dụ.\n3. Nói tự nhiên, không học thuộc.\n\n## Part 1 là gì?\n\nGiám khảo hỏi 10–12 câu ngắn về bản thân và chủ đề quen thuộc (việc học, sở thích, quê hương) trong 4–5 phút. Mỗi câu trả lời khoảng **15–25 giây** là vừa.\n\n## Khung trả lời\n\n1. **Trả lời thẳng:** Yes / No / It depends.\n2. **Lý do:** because…, since…\n3. **Ví dụ hoặc chi tiết:** For example…, Last weekend…\n\n## Ví dụ\n\n**Q:** *Do you like cooking?*\n\n*Yes, I love cooking, because it relaxes me after a long day. For example, I usually make soup for my family at weekends.*\n\n→ Thẳng, lý do, ví dụ.\n\n## Cụm mở rộng hữu ích\n\n- *To be honest, …*\n- *The main reason is that…*\n- *Especially when…*\n\n## Lỗi thường gặp\n\n- Trả lời chỉ một từ: *\"Yes.\"*\n- Nói quá dài như Part 2, giám khảo phải ngắt lời.\n- Lặp lại nguyên câu hỏi trong câu trả lời.\n\n> **IELTS Note:** Fluency and Coherence chấm khả năng nói liền mạch; câu trả lời có lý do và ví dụ cho thấy bạn mở rộng ý được."
+    },
+    {
+        "code": "S6-10",
+        "notes": [
+            "Khi kể chuyện, dùng quá khứ đơn cho các sự kiện chính, quá khứ tiếp diễn cho bối cảnh (\"I was walking when...\"), quá khứ hoàn thành cho việc xảy ra trước (\"By the time we arrived, the film had started\"). Nối các sự kiện bằng \"First\", \"After that\", \"Eventually\".\n\nVí dụ: It was raining and we were waiting for the bus when we saw an old friend."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 2: kể chuyện bằng thì quá khứ và từ nối thời gian",
+        "topic": "Speaking Part 2: bài nói 2 phút",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Kể chuyện trong Part 2 bằng các thì quá khứ chính xác.\n2. Phân biệt sự kiện chính và bối cảnh.\n3. Nối các sự kiện bằng từ chỉ thời gian.\n\n## Grammar Core\n\n- **Quá khứ đơn** cho sự kiện chính: *We arrived at noon.*\n- **Quá khứ tiếp diễn** cho bối cảnh: *It was raining and we were waiting for the bus…*\n- **Quá khứ hoàn thành** cho việc xảy ra trước: *By the time we arrived, the film had started.*\n- **Used to** cho thói quen cũ: *I used to visit her every summer.*\n\n## Từ nối thời gian\n\n| Thứ tự | Cụm |\n| --- | --- |\n| mở đầu | At first, In the beginning |\n| tiếp theo | After that, Then, Later |\n| cùng lúc | While, Meanwhile |\n| kết | Eventually, In the end |\n\n## Ví dụ\n\n*It was raining and we were waiting for the bus when we saw an old friend from primary school. We hadn't met for ten years, so at first I didn't recognise him. After that, we went to a café and talked for hours.*\n\n## Lỗi thường gặp\n\n- Kể toàn bằng hiện tại: ~~Yesterday I go~~.\n- Sai động từ bất quy tắc: ~~buyed~~ → *bought*, ~~meeted~~ → *met*.\n- Lặp \"and then\" thay vì đổi từ nối.\n\n> **IELTS Note:** Câu kết hợp quá khứ tiếp diễn và quá khứ đơn (*was doing… when…*) là cấu trúc phức đơn giản giúp tăng điểm ngữ pháp."
+    },
+    {
+        "code": "S6-11",
+        "notes": [
+            "Đừng dừng đột ngột. Hãy kết bằng một cảm nhận hoặc điều rút ra (\"Looking back, ...\"). Sau bài nói, giám khảo có thể hỏi một hai câu ngắn (\"Would you recommend it?\"): trả lời trong một hai câu, có lý do, không nói thêm hai phút.\n\nVí dụ: Looking back, it was the trip that taught me to be more independent, and I'd love to go again."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 2: kết bài và trả lời câu hỏi phụ",
+        "topic": "Speaking Part 2: bài nói 2 phút",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Kết bài Part 2 bằng cảm nhận hoặc điều rút ra.\n2. Trả lời ngắn gọn câu hỏi phụ sau bài nói.\n3. Biết khi nào dừng.\n\n## Kết bài\n\nĐừng dừng đột ngột hay nói \"That's all\". Hãy kết bằng:\n\n- **Cảm nhận:** *Looking back, it was one of the best days of my life.*\n- **Điều rút ra:** *It taught me to be more independent.*\n- **Mong muốn:** *I'd love to go there again one day.*\n\n## Câu hỏi phụ (rounding-off questions)\n\nSau bài nói, giám khảo có thể hỏi 1–2 câu ngắn:\n\n- *Would you recommend it to others?*\n- *Do your friends feel the same?*\n\nTrả lời **1–2 câu**, có lý do, không nói thêm hai phút.\n\n## Ví dụ\n\n*Looking back, it was the trip that taught me to be more independent, and I'd love to go again.*\n\n**Q:** *Would you recommend Sapa to others?*\n\n*Definitely, especially for people who enjoy walking, because the views are amazing.*\n\n## Khi giám khảo ngắt lời\n\nKhi nghe *\"Thank you\"*, hãy dừng ngay, kể cả khi chưa nói xong câu. Bị ngắt lời không làm mất điểm.\n\n## Lỗi thường gặp\n\n- Kết bằng \"That's all\" hoặc \"Finish\".\n- Trả lời câu hỏi phụ quá dài.\n\n> **IELTS Note:** Một câu kết rõ ràng giúp bài nói có cấu trúc trọn vẹn, tốt cho tiêu chí Fluency and Coherence."
+    },
+    {
+        "code": "S6-12",
+        "notes": [
+            "Câu hỏi Part 3 thường trừu tượng hơn Part 1. Hãy trả lời theo khung: ý kiến → lý do → ví dụ → (kết quả). Cụm gợi ý: \"From my point of view...\", \"mainly because...\", \"For instance...\", \"which means...\".\n\nVí dụ: I think cities need more parks, mainly because people have little space to exercise. For instance, many people jog on the pavement."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 3: nêu ý kiến và giải thích",
+        "topic": "Speaking Part 3: thảo luận và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nêu ý kiến của mình trong Part 3 một cách rõ ràng.\n2. Giải thích bằng lý do và ví dụ cụ thể.\n3. Mở rộng câu trả lời bằng kết quả hoặc hệ quả.\n\n## Khung trả lời\n\n1. **Ý kiến:** *From my point of view, …*\n2. **Lý do:** *mainly because…*\n3. **Ví dụ:** *For instance, …*\n4. **Kết quả:** *which means…, as a result…*\n\n## Cụm nêu ý kiến\n\n| Mức độ | Cụm |\n| --- | --- |\n| chắc chắn | I strongly believe that… |\n| trung lập | I'd say that…, I tend to think… |\n| thận trọng | It seems to me that… |\n\n## Ví dụ\n\n**Q:** *Should cities build more parks?*\n\n*From my point of view, they should, mainly because people in big cities have very little space to exercise. For instance, many people in Ho Chi Minh City jog on the pavement next to heavy traffic, which means they breathe in a lot of polluted air.*\n\n→ Ý kiến → lý do → ví dụ → kết quả.\n\n## Lỗi thường gặp\n\n- Nêu ý kiến rồi dừng, không giải thích.\n- Ví dụ quá chung chung: *\"many people think so\"*.\n- Dùng \"I think\" ở mọi câu.\n\n> **IELTS Note:** Câu hỏi Part 3 không có đáp án đúng; giám khảo chấm khả năng lập luận và ngôn ngữ, không chấm ý kiến."
+    },
+    {
+        "code": "S6-13",
+        "notes": [
+            "Nhiều câu Part 3 hỏi về sự thay đổi theo thời gian. Dùng \"used to\" và quá khứ đơn cho xưa, hiện tại đơn cho nay, và từ nối đối lập như \"whereas\", \"while\", \"nowadays\". So sánh hơn có thể được nhấn bằng \"far\", \"much\", \"slightly\".\n\nVí dụ: In the past people used to write letters, whereas nowadays they mostly send messages."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 3: so sánh xưa và nay",
+        "topic": "Speaking Part 3: thảo luận và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. So sánh cuộc sống xưa và nay trong Part 3.\n2. Dùng \"used to\" và từ nối đối lập chính xác.\n3. Nhấn mức độ khi so sánh.\n\n## Grammar Core\n\n- **Used to + động từ nguyên mẫu:** thói quen trong quá khứ. *People used to write letters.*\n- **Hiện tại đơn / hiện tại hoàn thành** cho ngày nay: *Nowadays people send messages. Communication has become much faster.*\n- **Whereas / while** nối hai vế đối lập: *…, whereas nowadays…*\n- **Nhấn so sánh:** *far / much / a lot* (nhiều), *slightly / a bit* (một chút) + so sánh hơn.\n\n## Khung trả lời\n\n1. Nói về quá khứ.\n2. Nói về hiện tại bằng từ đối lập.\n3. Giải thích nguyên nhân thay đổi.\n4. Nhận xét: tốt hơn hay tệ hơn?\n\n## Ví dụ\n\n**Q:** *How has communication changed?*\n\n*In the past people used to write letters, whereas nowadays they mostly send messages. This is mainly because smartphones are much cheaper than before. Communication is far faster now, but perhaps slightly less personal.*\n\n## Lỗi thường gặp\n\n- ~~use to~~ thiếu \"d\", hoặc ~~used to went~~.\n- ~~more faster~~ → *much faster*.\n- Chỉ nói hiện tại, quên phần quá khứ.\n\n> **IELTS Note:** Câu hỏi \"How has… changed?\" rất hay gặp trong Part 3; chuẩn bị sẵn khung so sánh giúp bạn trả lời trôi chảy."
+    },
+    {
+        "code": "S6-14",
+        "notes": [
+            "Khi được hỏi về tương lai, hãy dự đoán thận trọng với \"is likely to\", \"will probably\", \"might\". Khi bàn về giải pháp, dùng \"One way to tackle this would be to...\", \"Governments could...\", và câu điều kiện loại 2 cho tình huống giả định: \"If cities banned cars, the air would be cleaner.\"\n\nVí dụ: If the government banned cars in the centre, the air would be cleaner and the streets safer."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 3: dự đoán tương lai và đề xuất giải pháp",
+        "topic": "Speaking Part 3: thảo luận và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Dự đoán tương lai một cách thận trọng.\n2. Đề xuất giải pháp cho vấn đề xã hội.\n3. Dùng câu điều kiện loại 2 cho tình huống giả định.\n\n## Dự đoán thận trọng\n\n| Mức chắc chắn | Cụm |\n| --- | --- |\n| cao | will definitely, is bound to |\n| trung bình | is likely to, will probably |\n| thấp | might, could, may |\n\n*In the future, more people are likely to work from home.*\n\n## Đề xuất giải pháp\n\n- *One way to tackle this would be to…*\n- *The government could…*\n- *It would be a good idea to…*\n\n## Điều kiện loại 2\n\n**If + quá khứ đơn, would + động từ nguyên mẫu** cho tình huống giả định:\n\n*If cities banned cars in the centre, the air would be cleaner.*\n\n## Ví dụ\n\n**Q:** *How can traffic in big cities be reduced?*\n\n*One way to tackle this would be to improve public transport. If the government built more metro lines, fewer people would need to drive. In the future, traffic will probably get worse unless we act now.*\n\n## Lỗi thường gặp\n\n- Dự đoán quá chắc chắn: *\"Everyone will…\"*.\n- ~~If the government would build~~ → *If the government built*.\n- Chỉ nêu vấn đề, không đưa giải pháp.\n\n> **IELTS Note:** Câu điều kiện và động từ khuyết thiếu (might, could) là cấu trúc phức mà giám khảo tìm khi cho band 6.0 trở lên ở tiêu chí ngữ pháp."
+    },
+    {
+        "code": "S6-15",
+        "notes": [
+            "Bạn không cần đồng ý hoàn toàn với giám khảo. Hãy thừa nhận phần đúng rồi nêu quan điểm của mình: \"That's true to some extent, but...\", \"I partly agree, but...\". Tránh nói thẳng \"You are wrong\". Nếu có hai mặt, trình bày cả hai rồi kết luận.\n\nVí dụ: On the one hand, phones help children contact parents; on the other hand, they can distract them. Overall, clear rules are the best solution."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 3: đồng ý, phản biện và nhượng bộ lịch sự",
+        "topic": "Speaking Part 3: thảo luận và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Đồng ý hoặc phản biện ý kiến một cách lịch sự.\n2. Thừa nhận phần đúng trước khi đưa quan điểm khác.\n3. Trình bày hai mặt của vấn đề rồi kết luận.\n\n## Cụm lịch sự\n\n| Chức năng | Cụm |\n| --- | --- |\n| đồng ý | I completely agree. That's a good point. |\n| đồng ý một phần | That's true to some extent, but… I partly agree, but… |\n| phản biện | I'm not sure I entirely agree. I see it slightly differently. |\n| nhượng bộ | Although…, it's true that… |\n\n## Khung trả lời hai mặt\n\n1. **Mặt thứ nhất:** *On the one hand, …*\n2. **Mặt thứ hai:** *On the other hand, …*\n3. **Kết luận:** *Overall, …*\n\n## Ví dụ\n\n**Q:** *Should children have mobile phones?*\n\n*On the one hand, phones help children contact their parents in an emergency. On the other hand, they can distract them from studying. Overall, I think clear rules about when to use them are the best solution.*\n\n## Lỗi thường gặp\n\n- Nói thẳng *\"You are wrong\"* hay *\"No, that's not true.\"*\n- Chỉ đồng ý mà không giải thích.\n- Trình bày hai mặt nhưng không kết luận.\n\n> **IELTS Note:** Câu nhượng bộ (*Although…*, *While it's true that…*) cho thấy khả năng lập luận phức tạp, phù hợp với band 6.0–6.5."
+    },
+    {
+        "code": "S6-16",
+        "notes": [
+            "Từ đi thành cụm sẽ tự nhiên hơn từ đơn lẻ. Học collocation theo động từ: \"make a decision\", \"take a break\", \"do research\", \"heavy traffic\". Dùng từ bạn chắc chắn thay vì từ quá trang trọng học thuộc.\n\nVí dụ: I always take a break after an hour of studying, because it helps me concentrate."
+        ],
+        "skill": "SPEAKING",
+        "title": "Từ vựng theo chủ đề và collocation",
+        "topic": "Speaking: từ vựng và phát âm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Học và dùng từ vựng theo cụm (collocation).\n2. Chọn đúng động từ đi kèm: make, do, take, have.\n3. Dùng từ vựng theo chủ đề quen thuộc của Speaking.\n\n## Collocation là gì?\n\nCollocation là những từ thường đi cùng nhau. Người bản ngữ nói *heavy traffic*, không nói ~~big traffic~~; *make a decision*, không nói ~~do a decision~~.\n\n## Động từ hay nhầm\n\n| make | do | take | have |\n| --- | --- | --- | --- |\n| a decision | research | a break | a rest |\n| progress | homework | a photo | a chat |\n| friends | exercise | part in | fun |\n\n## Theo chủ đề\n\n- **Học tập:** *meet a deadline, pass an exam, attend a lecture*\n- **Thành phố:** *heavy traffic, public transport, crowded streets*\n- **Sức khỏe:** *keep fit, a balanced diet, get enough sleep*\n\n## Ví dụ\n\n*I always take a break after an hour of studying, because it helps me concentrate. I also try to do some exercise in the evening to keep fit.*\n\n## Cách học\n\n1. Ghi cả cụm vào sổ, không ghi từ lẻ.\n2. Đặt một câu về bản thân với mỗi cụm.\n3. Ưu tiên cụm bạn dùng chắc chắn, không dùng từ quá trang trọng học thuộc.\n\n## Lỗi thường gặp\n\n- ~~do a mistake~~ → *make a mistake*.\n- Dùng từ hiếm nhưng sai ngữ cảnh.\n\n> **IELTS Note:** Lexical Resource band 6.0 cần \"một số collocation ít phổ biến\"; dùng đúng vài cụm tự nhiên tốt hơn nhiều từ khó mà sai."
+    },
+    {
+        "code": "S6-17",
+        "notes": [
+            "Quên từ là chuyện bình thường. Đừng im lặng và đừng chuyển sang tiếng Việt: hãy mô tả điều bạn muốn nói bằng từ đơn giản hơn. Cụm gợi ý: \"the place where you...\", \"a kind of...\", \"something you use to...\", \"it's what you...\".\n\nVí dụ: It's the shop where you buy medicine."
+        ],
+        "skill": "SPEAKING",
+        "title": "Diễn đạt lại khi quên từ",
+        "topic": "Speaking: từ vựng và phát âm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Tiếp tục nói khi quên một từ.\n2. Mô tả điều mình muốn nói bằng từ đơn giản hơn (paraphrase).\n3. Giữ sự trôi chảy thay vì im lặng.\n\n## Cụm diễn đạt lại\n\n| Mô tả | Cụm |\n| --- | --- |\n| nơi chốn | the place where you… |\n| đồ vật | something you use to… |\n| loại | a kind of…, a type of… |\n| người | the person who… |\n| hành động | it's when you… |\n\n## Cách làm từng bước\n\n1. Nhận ra mình quên từ: đừng dừng lại tìm.\n2. Chọn một đặc điểm: công dụng, nơi chốn, hình dáng, người dùng.\n3. Mô tả bằng cụm ở trên.\n4. Nói tiếp ý chính của câu.\n\n## Ví dụ\n\nQuên từ *pharmacy*: *\"I went to… the shop where you buy medicine.\"*\n\nQuên từ *umbrella*: *\"I forgot my… you know, the thing you use to keep dry when it rains.\"*\n\nQuên từ *receptionist*: *\"the person who answers the phone at a hotel.\"*\n\n## Lỗi thường gặp\n\n- Im lặng lâu hoặc nói \"um\" liên tục.\n- Chuyển sang tiếng Việt.\n- Hỏi giám khảo \"How do you say…?\"\n\n> **IELTS Note:** Khả năng paraphrase là một tiêu chí của Lexical Resource. Mô tả trôi chảy khi quên từ có thể được đánh giá tốt hơn dùng đúng từ đó nhưng ngắt quãng."
+    },
+    {
+        "code": "S6-18",
+        "notes": [
+            "Trọng âm từ nằm ở một âm tiết: phoTOgraphy, imPORtant, deCIsion. Một số từ đổi trọng âm theo loại từ: danh từ REcord, động từ reCORD. Trong câu, nhấn vào từ mang nghĩa (danh từ, động từ chính, tính từ) và đọc nhẹ các từ chức năng (the, to, of).\n\nVí dụ: I WANT to TRAvel to a QUIet BEACH next SUMmer."
+        ],
+        "skill": "SPEAKING",
+        "title": "Trọng âm từ và trọng âm câu",
+        "topic": "Speaking: từ vựng và phát âm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Đặt trọng âm từ đúng ở các từ nhiều âm tiết.\n2. Nhận ra từ đổi trọng âm theo từ loại.\n3. Nhấn đúng từ mang nghĩa trong câu.\n\n## Trọng âm từ (word stress)\n\nMỗi từ nhiều âm tiết có **một âm tiết nhấn**: đọc to hơn, dài hơn, cao hơn.\n\n| Từ | Trọng âm |\n| --- | --- |\n| photography | pho**TO**graphy |\n| important | im**POR**tant |\n| decision | de**CI**sion |\n| environment | en**VI**ronment |\n\n## Từ đổi trọng âm theo từ loại\n\n| Danh từ | Động từ |\n| --- | --- |\n| **RE**cord | re**CORD** |\n| **PRE**sent | pre**SENT** |\n| **IN**crease | in**CREASE** |\n\n## Trọng âm câu (sentence stress)\n\n- **Nhấn:** danh từ, động từ chính, tính từ, trạng từ (từ mang nghĩa).\n- **Đọc nhẹ:** *the, a, to, of, and, is* (từ chức năng).\n\n## Ví dụ\n\n*I **WANT** to **TRA**vel to a **QUI**et **BEACH** next **SUM**mer.*\n\n## Cách luyện\n\n1. Tra trọng âm trong từ điển khi học từ mới.\n2. Ghi âm câu trả lời và nghe lại.\n3. Đọc theo người bản ngữ (shadowing).\n\n## Lỗi thường gặp\n\n- Nhấn mọi âm tiết đều nhau.\n- Đọc to cả \"the\", \"to\".\n\n> **IELTS Note:** Pronunciation chiếm một phần tư điểm Speaking; trọng âm sai khiến giám khảo khó hiểu dù phát âm từng âm đúng."
+    },
+    {
+        "code": "S6-19",
+        "notes": [
+            "Người bản ngữ nối phụ âm cuối với nguyên âm đầu của từ sau (\"pick it up\" nghe như \"pi-ki-tup\"), ngắt nghỉ sau mỗi nhóm ý, và lên xuống giọng để báo ý quan trọng. Câu khẳng định thường xuống giọng ở cuối; khi liệt kê thì lên giọng ở các mục đầu và xuống ở mục cuối. Giọng đều đều khiến câu khó theo dõi.\n\nVí dụ: I like tea ↗, coffee ↗ and juice ↘."
+        ],
+        "skill": "SPEAKING",
+        "title": "Nối âm, ngắt nghỉ và ngữ điệu",
+        "topic": "Speaking: từ vựng và phát âm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nối âm giữa các từ để nói tự nhiên hơn.\n2. Ngắt nghỉ sau mỗi nhóm ý.\n3. Lên xuống giọng đúng ở câu khẳng định, câu hỏi và khi liệt kê.\n\n## Nối âm (linking)\n\nPhụ âm cuối của từ trước nối với nguyên âm đầu của từ sau:\n\n- *pick it up* → \"pi-ki-tup\"\n- *an apple* → \"a-napple\"\n- *turn it off* → \"tur-ni-toff\"\n\n## Ngắt nghỉ (pausing)\n\nNgắt sau mỗi nhóm ý, không ngắt giữa cụm:\n\n*When I was a child | I used to live | in a small village | near the sea.*\n\n## Ngữ điệu (intonation)\n\n| Kiểu câu | Ngữ điệu |\n| --- | --- |\n| câu khẳng định | xuống giọng ở cuối ↘ |\n| câu hỏi Yes/No | lên giọng ở cuối ↗ |\n| câu hỏi Wh- | xuống giọng ↘ |\n| liệt kê | lên ở các mục đầu, xuống ở mục cuối |\n\n## Ví dụ\n\n*I like tea ↗, coffee ↗ and juice ↘.*\n\n*Do you like it ↗? What do you like most ↘?*\n\n## Cách luyện\n\n1. Nghe một câu mẫu, đánh dấu chỗ nối âm và ngắt nghỉ.\n2. Đọc theo (shadowing) nhiều lần.\n3. Ghi âm và so sánh.\n\n## Lỗi thường gặp\n\n- Đọc từng từ rời rạc như đọc chính tả.\n- Giọng đều đều từ đầu đến cuối.\n\n> **IELTS Note:** Band 6.0 Pronunciation yêu cầu dùng được một số đặc điểm như nối âm và ngữ điệu, dù chưa đều đặn."
+    },
+    {
+        "code": "S6-2",
+        "notes": [
+            "Dùng 1 phút ghi 3-4 từ khóa. Nói theo thứ tự các gạch đầu dòng. Mở rộng bằng cảm xúc và ví dụ.\n\nVí dụ: I'd like to talk about a park near my house, which I visit every Sunday."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 2: nói 2 phút theo cue card",
+        "topic": "Speaking: Part 1, 2 và 3",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Dùng một phút chuẩn bị để ghi từ khóa cho cue card.\n2. Nói liên tục khoảng hai phút theo các gạch đầu dòng.\n3. Mở rộng bằng chi tiết, cảm xúc và ví dụ.\n\n## Part 2 là gì?\n\nBạn nhận một cue card gồm chủ đề, 3–4 gạch đầu dòng và câu \"and explain…\". Bạn có **1 phút chuẩn bị** và nói **1–2 phút**.\n\n## Cách làm từng bước\n\n1. **Chuẩn bị (1 phút):** ghi 3–4 từ khóa cho mỗi gạch đầu dòng, không viết câu.\n2. **Mở bài:** một câu nêu rõ chủ đề.\n3. **Thân bài:** đi theo thứ tự các gạch đầu dòng, mỗi ý 20–30 giây.\n4. **Phần \"explain\":** nói lý do và cảm xúc, đây là phần dài nhất.\n5. **Kết:** một câu cảm nhận.\n\n## Ví dụ\n\nCue card: *Describe a place you like to visit.*\n\n*I'd like to talk about a small park near my house, which I visit every Sunday morning.*\n\n## Cụm hữu ích\n\n- *What I like most about it is…*\n- *It reminds me of…*\n- *The reason it means so much to me is…*\n\n## Lỗi thường gặp\n\n- Dừng sau 40 giây.\n- Ghi chú cả câu nên hết thời gian chuẩn bị.\n\n> **IELTS Note:** Giám khảo sẽ ngắt lời khi hết thời gian; nói đến khi được ngắt là dấu hiệu tốt cho Fluency."
+    },
+    {
+        "code": "S6-3",
+        "notes": [
+            "Nêu ý kiến rồi giải thích. So sánh quá khứ và hiện tại. Đưa ví dụ từ xã hội.\n\nVí dụ: I think cities need more parks, mainly because people have little space to exercise."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 3: thảo luận và nêu ý kiến",
+        "topic": "Speaking: Part 1, 2 và 3",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Trả lời câu hỏi Part 3 bằng ý kiến có lý do.\n2. Mở rộng sang xã hội, không chỉ nói về bản thân.\n3. So sánh quá khứ, hiện tại và đưa dự đoán.\n\n## Part 3 là gì?\n\nGiám khảo hỏi 4–6 câu trừu tượng liên quan đến chủ đề Part 2, trong 4–5 phút. Mỗi câu trả lời nên dài **30–45 giây**.\n\n## Khung trả lời\n\n1. **Ý kiến:** *I think…, In my opinion…*\n2. **Lý do:** *mainly because…*\n3. **Ví dụ từ xã hội:** *For instance, in many Vietnamese cities…*\n4. **Kết quả hoặc so sánh:** *which means…, compared with the past…*\n\n## Ví dụ\n\n**Q:** *Do cities need more parks?*\n\n*I think they do, mainly because people in big cities have little space to exercise. For instance, in Hanoi many people jog on busy pavements, which is not very safe.*\n\n## Kiểu câu hỏi hay gặp\n\n| Kiểu | Cụm gợi ý |\n| --- | --- |\n| ý kiến | From my point of view… |\n| so sánh | Compared with the past… |\n| tương lai | In the future, it is likely that… |\n\n## Lỗi thường gặp\n\n- Chỉ kể chuyện cá nhân.\n- Trả lời quá ngắn, không có lý do.\n\n> **IELTS Note:** Part 3 là nơi thể hiện band 6.0 trở lên: lập luận rõ ràng, từ vựng trừu tượng và câu phức."
+    },
+    {
+        "code": "S6-4",
+        "notes": [
+            "Part 1 mở đầu bằng các câu quen thuộc về việc học, công việc và quê hương. Đừng trả lời một từ: hãy trả lời thẳng câu hỏi rồi thêm một chi tiết cụ thể. Các cụm hữu ích: \"I'm currently...\", \"I come from...\", \"What I like most about it is...\".\n\nVí dụ: I'm a second-year student, majoring in marketing at a university in Hanoi."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 1: giới thiệu bản thân và quê hương",
+        "topic": "Speaking Part 1: chủ đề quen thuộc",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Trả lời các câu hỏi mở đầu về việc học, công việc và quê hương.\n2. Thêm một chi tiết cụ thể vào mỗi câu trả lời.\n3. Dùng các cụm giới thiệu tự nhiên.\n\n## Câu hỏi hay gặp\n\n- *Do you work or are you a student?*\n- *Where is your hometown?*\n- *What do you like most about your hometown?*\n\n## Khung trả lời\n\n1. **Trả lời thẳng.**\n2. **Thêm chi tiết:** nơi chốn, ngành học, đặc điểm.\n3. **Lý do hoặc cảm nhận:** dùng *because*, *which is why*.\n\n## Ví dụ\n\n**Q:** *Do you work or are you a student?*\n\n*I'm a second-year student, majoring in marketing at a university in Hanoi. I chose it because I enjoy working with people.*\n\n**Q:** *What do you like about your hometown?*\n\n*What I like most about it is the food. There are lots of cheap street stalls, so you can eat well every day.*\n\n## Cụm hữu ích\n\n- *I'm currently…*, *I come from…*, *It's a small city in the north of Vietnam.*\n- *What I like most about it is…*\n\n## Lỗi thường gặp\n\n- Trả lời một từ: *\"Student.\"*\n- Đọc thuộc lòng một đoạn giới thiệu dài.\n- Dùng sai thì: *I am study* thay cho *I study / I'm studying*.\n\n> **IELTS Note:** Vài câu đầu giúp bạn bớt căng thẳng; trả lời tự nhiên và đủ ý để tạo ấn tượng tốt ngay từ đầu."
+    },
+    {
+        "code": "S6-5",
+        "notes": [
+            "Khi nói về thói quen, hãy cho biết tần suất và một chi tiết cụ thể. Dùng trạng từ tần suất (always, usually, sometimes, rarely) trước động từ chính, và các cụm thể hiện sự yêu thích như \"I'm really into...\", \"I'm keen on...\".\n\nVí dụ: I usually go jogging before breakfast, about three times a week, because it wakes me up."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 1: thói quen và sở thích",
+        "topic": "Speaking Part 1: chủ đề quen thuộc",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nói về thói quen và sở thích với tần suất cụ thể.\n2. Dùng trạng từ tần suất đúng vị trí.\n3. Thay \"I like\" bằng các cụm đa dạng hơn.\n\n## Grammar Core\n\n- **Trạng từ tần suất** đứng trước động từ chính, sau \"be\": *I usually get up at six. I'm always busy on Mondays.*\n- **Cụm tần suất** đứng cuối câu: *three times a week, every evening, once in a while.*\n\n## Thay cho \"I like\"\n\n| Cụm | Mức độ |\n| --- | --- |\n| I'm really into… | rất thích |\n| I'm keen on… | thích |\n| I'm a big fan of… | rất thích |\n| I don't mind… | không phiền |\n| I'm not a big fan of… | không thích lắm |\n\n## Khung trả lời\n\n1. Trả lời thẳng.\n2. Nói tần suất.\n3. Lý do hoặc ví dụ.\n\n## Ví dụ\n\n**Q:** *Do you do any sport?*\n\n*Yes, I'm really into jogging. I usually go before breakfast, about three times a week, because it wakes me up and helps me focus in class.*\n\n## Lỗi thường gặp\n\n- Đặt trạng từ sai chỗ: ~~I go usually~~.\n- Dùng \"I like\" trong mọi câu.\n- Quên chia động từ ngôi thứ ba: ~~My brother play football~~ → *My brother plays football*.\n\n> **IELTS Note:** Lexical Resource đánh giá sự đa dạng; dùng 2–3 cụm thay cho \"I like\" là cách dễ nhất để cải thiện."
+    },
+    {
+        "code": "S6-6",
+        "notes": [
+            "Giám khảo muốn nghe bạn dùng đúng thì theo câu hỏi. Quá khứ đơn cho việc đã kết thúc (\"I went...\"), hiện tại hoàn thành cho trải nghiệm đến nay (\"I have visited...\"), \"be going to / be planning to\" cho kế hoạch.\n\nVí dụ: I'm planning to take the IELTS test in June, so I'm going to practise speaking every day."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 1: quá khứ, hiện tại và kế hoạch",
+        "topic": "Speaking Part 1: chủ đề quen thuộc",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Chọn đúng thì theo câu hỏi của giám khảo.\n2. Nói về trải nghiệm đã qua, hiện tại và kế hoạch.\n3. Kết hợp nhiều thì trong một câu trả lời.\n\n## Grammar Core\n\n| Câu hỏi | Thì | Ví dụ |\n| --- | --- | --- |\n| What did you do last weekend? | quá khứ đơn | I visited my grandparents. |\n| Have you ever…? | hiện tại hoàn thành | I've been to Da Nang twice. |\n| What do you usually…? | hiện tại đơn | I usually stay at home. |\n| What are your plans…? | be going to / be planning to | I'm going to… |\n\n## Cách làm\n\n1. Nghe kỹ thì của câu hỏi.\n2. Trả lời bằng cùng thì đó.\n3. Mở rộng bằng một thì khác khi tự nhiên.\n\n## Ví dụ\n\n**Q:** *Are you planning to take any exams?*\n\n*Yes, I'm planning to take the IELTS test in June, so I'm going to practise speaking every day. I took a mock test last month and got 5.5.*\n\n→ Kế hoạch (be planning to, be going to) + quá khứ đơn (took).\n\n## Lỗi thường gặp\n\n- Dùng hiện tại cho việc đã qua: ~~Last weekend I go~~.\n- Dùng quá khứ đơn với \"ever\": ~~Did you ever~~ → *Have you ever*.\n- Quên \"to\" sau \"planning\".\n\n> **IELTS Note:** Grammatical Range and Accuracy cần cả sự chính xác lẫn đa dạng; kết hợp 2–3 thì một cách tự nhiên là dấu hiệu band 6.0."
+    },
+    {
+        "code": "S6-7",
+        "notes": [
+            "Đôi khi giám khảo hỏi một câu lạ. Đừng im lặng và đừng lặp \"um\" nhiều lần: hãy dùng một cụm kéo dài thời gian tự nhiên (\"That's an interesting question\", \"Let me think...\") rồi trả lời bằng điều bạn thật sự nghĩ. Đổi cụm theo từng câu để không bị máy móc.\n\nVí dụ: That's an interesting question. Let me think... Actually, I do like looking at clouds on my way home."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 1: câu hỏi bất ngờ và kéo dài thời gian",
+        "topic": "Speaking Part 1: chủ đề quen thuộc",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Xử lý câu hỏi lạ mà không im lặng.\n2. Dùng cụm kéo dài thời gian tự nhiên.\n3. Trả lời thật lòng khi ít trải nghiệm về chủ đề.\n\n## Cụm kéo dài thời gian\n\n| Cụm | Dùng khi |\n| --- | --- |\n| That's an interesting question. | câu hỏi bất ngờ |\n| Let me think… | cần vài giây |\n| I've never really thought about it, but… | chưa nghĩ tới |\n| To be honest, I'm not sure, but I guess… | không chắc |\n\n## Cách làm\n\n1. Dùng **một** cụm ngắn (2–3 giây).\n2. Trả lời thẳng, kể cả khi câu trả lời là \"not really\".\n3. Thêm một chi tiết hoặc lý do.\n4. Đổi cụm theo từng câu, không lặp một cụm.\n\n## Ví dụ\n\n**Q:** *Do you often look at the sky?*\n\n*That's an interesting question. Let me think… Actually, I do like looking at clouds on my way home, especially when the sunset turns them orange.*\n\n**Q:** *Do you like birds?*\n\n*To be honest, I've never really thought about it, but I enjoy hearing them in the morning.*\n\n## Lỗi thường gặp\n\n- Im lặng lâu hoặc nói \"um\" liên tục.\n- Dùng một cụm cho mọi câu hỏi.\n- Nói \"I don't know\" rồi dừng.\n\n> **IELTS Note:** Giám khảo không chấm ý kiến đúng hay sai, chỉ chấm cách bạn nói. Một câu trả lời đơn giản, trôi chảy tốt hơn một khoảng lặng."
+    },
+    {
+        "code": "S6-8",
+        "notes": [
+            "Cue card gồm một chủ đề, ba hoặc bốn gạch đầu dòng và phần \"and explain\". Hãy chọn câu chuyện bạn nhớ rõ và nói được lâu nhất, không phải câu chuyện \"ấn tượng\" nhất. Dùng một phút chuẩn bị để ghi từ khóa cho từng gạch đầu dòng.\n\nVí dụ: Notes for a trip: where – Sapa; who – cousin; what – trekking; feeling – proud."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 2: đọc cue card và chọn câu chuyện",
+        "topic": "Speaking Part 2: bài nói 2 phút",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Đọc nhanh cue card và hiểu từng yêu cầu.\n2. Chọn câu chuyện dễ nói lâu nhất.\n3. Ghi từ khóa hiệu quả trong một phút.\n\n## Cấu trúc cue card\n\n- **Chủ đề:** *Describe a trip you enjoyed.*\n- **3–4 gạch đầu dòng:** *where, who with, what you did.*\n- **\"and explain…\":** *why you enjoyed it.* Đây là phần lý do và cảm xúc.\n\n## Chọn câu chuyện\n\n1. Chọn trải nghiệm bạn **nhớ rõ chi tiết**, không cần ấn tượng nhất.\n2. Có thể chọn câu chuyện dùng được cho nhiều cue card (một chuyến đi, một người bạn).\n3. Quyết định trong 10 giây đầu, đừng đổi ý.\n\n## Ghi chú trong 1 phút\n\n| Gạch đầu dòng | Từ khóa |\n| --- | --- |\n| where | Sapa, mountains |\n| who | cousin Minh |\n| what | trekking, rice fields |\n| explain | proud, first long walk |\n\n## Ví dụ\n\n*Notes for a trip: where – Sapa; who – cousin; what – trekking; feeling – proud.*\n\nTừ những từ khóa này, bạn có thể nói mỗi ý 20–30 giây.\n\n## Lỗi thường gặp\n\n- Viết câu hoàn chỉnh nên không kịp ghi hết ý.\n- Bỏ qua phần \"explain\".\n- Chọn câu chuyện chưa từng trải qua nên thiếu chi tiết.\n\n> **IELTS Note:** Bạn được giữ cue card và giấy ghi chú khi nói; hãy liếc vào từ khóa để không bị lạc ý."
+    },
+    {
+        "code": "S6-9",
+        "notes": [
+            "Mở bằng một câu nêu chủ đề (\"I'd like to talk about...\"), rồi đi lần lượt theo các gạch đầu dòng. Dùng từ dẫn để người nghe biết bạn đang chuyển ý: \"To begin with\", \"Moving on to\", \"What made it special for me was...\".\n\nVí dụ: I'd like to talk about my English teacher in secondary school, Mrs Lan, who changed how I see learning."
+        ],
+        "skill": "SPEAKING",
+        "title": "Part 2: mở bài và triển khai theo từng ý",
+        "topic": "Speaking Part 2: bài nói 2 phút",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Mở bài Part 2 bằng một câu nêu rõ chủ đề.\n2. Triển khai lần lượt từng gạch đầu dòng.\n3. Dùng từ dẫn để chuyển ý mạch lạc.\n\n## Cách làm từng bước\n\n1. **Câu mở:** *I'd like to talk about…* + một chi tiết nhận diện.\n2. **Gạch đầu dòng 1–3:** mỗi ý 2–3 câu, có chi tiết cụ thể.\n3. **Phần \"explain\":** lý do, cảm xúc, ý nghĩa với bạn.\n4. **Câu kết** ngắn.\n\n## Từ dẫn khi chuyển ý\n\n| Chức năng | Cụm |\n| --- | --- |\n| bắt đầu | To begin with, …; First of all, … |\n| chuyển ý | Moving on to…; As for… |\n| nhấn mạnh | What made it special for me was… |\n| kết | All in all, … |\n\n## Ví dụ\n\nCue card: *Describe a teacher who influenced you.*\n\n*I'd like to talk about my English teacher in secondary school, Mrs Lan, who changed how I see learning. To begin with, she was always patient… Moving on to how she taught, she used songs and games… What made her special for me was that she believed in me.*\n\n## Lỗi thường gặp\n\n- Mở bài dài dòng, nhắc lại cả cue card.\n- Nhảy cóc giữa các ý, người nghe khó theo dõi.\n- Lặp \"and then\" liên tục.\n\n> **IELTS Note:** Coherence trong Speaking là người nghe theo kịp mạch chuyện; từ dẫn là \"biển chỉ đường\" cho giám khảo."
+    },
+    {
+        "code": "S60-1",
+        "notes": [
+            "Trôi chảy không có nghĩa là nói nhanh. Người nói tốt vẫn ngập ngừng, nhưng họ dùng **cụm câu đệm** (\"Well, let me think...\", \"That's an interesting question\") thay vì im lặng hay \"um um\".\n\nDùng **từ nối đơn giản** để các ý liền nhau: because (lý do), but (đối lập), so (kết quả), also (thêm ý).\n\nKhi quên từ, đừng dừng lại xin lỗi: hãy diễn đạt lại (\"What I mean is...\")."
+        ],
+        "skill": "SPEAKING",
+        "title": "Nói trôi chảy và mạch lạc",
+        "topic": "Khung kỹ năng Speaking (B1-C1)",
+        "theory": "Trôi chảy không có nghĩa là nói nhanh. Người nói tốt vẫn ngập ngừng, nhưng họ dùng **cụm câu đệm** (\"Well, let me think...\", \"That's an interesting question\") thay vì im lặng hay \"um um\".\n\nDùng **từ nối đơn giản** để các ý liền nhau: because (lý do), but (đối lập), so (kết quả), also (thêm ý).\n\nKhi quên từ, đừng dừng lại xin lỗi: hãy diễn đạt lại (\"What I mean is...\")."
+    },
+    {
+        "code": "S60-2",
+        "notes": [
+            "Bạn không cần từ khó, nhưng cần từ **chính xác** theo chủ đề: \"enormous\" thay cho \"very big\", \"delicious\" thay cho \"very good\".\n\nKhi quên một từ, hãy **mô tả nó** thay vì im lặng hoặc nói tiếng Việt: \"the shop where you buy medicine\" thay cho \"pharmacy\".\n\nChú ý các cụm từ đi cùng nhau: make a decision, take a break, do homework."
+        ],
+        "skill": "SPEAKING",
+        "title": "Từ vựng theo chủ đề và cách diễn đạt khi thiếu từ",
+        "topic": "Khung kỹ năng Speaking (B1-C1)",
+        "theory": "Bạn không cần từ khó, nhưng cần từ **chính xác** theo chủ đề: \"enormous\" thay cho \"very big\", \"delicious\" thay cho \"very good\".\n\nKhi quên một từ, hãy **mô tả nó** thay vì im lặng hoặc nói tiếng Việt: \"the shop where you buy medicine\" thay cho \"pharmacy\".\n\nChú ý các cụm từ đi cùng nhau: make a decision, take a break, do homework."
+    },
+    {
+        "code": "S65-1",
+        "notes": [
+            "Để đạt band cao, bạn cần trộn **câu đơn và câu phức**: mệnh đề với because, although, if; mệnh đề quan hệ với who, which; câu điều kiện.\n\nNhưng độ chính xác quan trọng không kém: for/since, hòa hợp chủ vị (she doesn't), thì của động từ.\n\nVí dụ: \"I drink tea every day because it helps me relax.\" (một ý phụ với because)."
+        ],
+        "skill": "SPEAKING",
+        "title": "Đa dạng cấu trúc câu khi nói",
+        "topic": "Khung kỹ năng Speaking (B1-C1)",
+        "theory": "Để đạt band cao, bạn cần trộn **câu đơn và câu phức**: mệnh đề với because, although, if; mệnh đề quan hệ với who, which; câu điều kiện.\n\nNhưng độ chính xác quan trọng không kém: for/since, hòa hợp chủ vị (she doesn't), thì của động từ.\n\nVí dụ: \"I drink tea every day because it helps me relax.\" (một ý phụ với because)."
+    },
+    {
+        "code": "SPK-PR-1",
+        "notes": [
+            "Phát âm là một trong bốn tiêu chí chấm Speaking. Bạn không cần giọng bản ngữ, nhưng người nghe phải hiểu bạn dễ dàng.\n\n**1. Trọng âm của từ.** Từ có hai âm tiết trở lên có một âm nhấn mạnh hơn: \"PHOtograph\", \"phoTOgrapher\". Tra trọng âm khi học từ mới.\n\n**2. Âm cuối.** Đọc rõ âm cuối: \"friends\" có /z/, \"walked\" có /t/. Người nói tiếng Việt hay bỏ âm cuối nhất, nên hãy luyện chậm từng từ rồi tăng tốc.\n\n**3. Nhấn câu và ngữ điệu.** Nhấn các từ mang nghĩa (danh từ, động từ chính, tính từ) và đọc lướt các từ chức năng (a, the, to, of). Lên giọng ở câu hỏi yes/no, xuống giọng ở cuối câu trần thuật.\n\n**4. Nối âm.** Nối phụ âm cuối với nguyên âm của từ sau: \"pick it up\" nghe như \"pi-ki-tup\". Nói theo cụm ý thay vì từng chữ."
+        ],
+        "skill": "SPEAKING",
+        "title": "Phát âm: trọng âm, âm cuối và ngữ điệu",
+        "topic": "Khung kỹ năng Speaking (B1-C1)",
+        "theory": "Phát âm là một trong bốn tiêu chí chấm Speaking. Bạn không cần giọng bản ngữ, nhưng người nghe phải hiểu bạn dễ dàng.\n\n**1. Trọng âm của từ.** Từ có hai âm tiết trở lên có một âm nhấn mạnh hơn: \"PHOtograph\", \"phoTOgrapher\". Tra trọng âm khi học từ mới.\n\n**2. Âm cuối.** Đọc rõ âm cuối: \"friends\" có /z/, \"walked\" có /t/. Người nói tiếng Việt hay bỏ âm cuối nhất, nên hãy luyện chậm từng từ rồi tăng tốc.\n\n**3. Nhấn câu và ngữ điệu.** Nhấn các từ mang nghĩa (danh từ, động từ chính, tính từ) và đọc lướt các từ chức năng (a, the, to, of). Lên giọng ở câu hỏi yes/no, xuống giọng ở cuối câu trần thuật.\n\n**4. Nối âm.** Nối phụ âm cuối với nguyên âm của từ sau: \"pick it up\" nghe như \"pi-ki-tup\". Nói theo cụm ý thay vì từng chữ."
+    },
+    {
+        "code": "T1",
+        "notes": [
+            "Reading: đọc lướt để tìm đoạn chứa con số hoặc chi tiết được hỏi, rồi đọc kỹ câu đó. Gặp từ lạ, dùng câu xung quanh để đoán nghĩa."
+        ],
+        "skill": "READING",
+        "title": "Cây trong thành phố",
+        "topic": "Cây cối: Reading",
+        "theory": "## Learning Outcomes\n\nBy the end of the lesson, students should be able to:\n\n1. Describe a natural environment.\n2. Express likes and dislikes about nature.\n3. Give a simple reason and example.\n\n## Grammar Core\n\n- **Present Simple**: facts, habits and preferences. *\"I often visit the countryside.\"*\n- **There is / There are**: describing a place. *\"There are many trees in this park.\"*\n- **Because / So**: reason and result. *\"It is peaceful, so I feel relaxed.\"*\n\n## Vocabulary Core\n\n- **Environment:** nature, forest, river, park, wildlife\n- **Describing:** beautiful, peaceful, fresh, green, quiet\n- **Problems:** pollution, dirty, crowded, plastic waste\n\n## Collocations\n\n- fresh air\n- green landscape\n- protect the environment\n- spend time outdoors\n\n## Idioms\n\n- **a breath of fresh air**: something refreshing. *\"The park is a breath of fresh air.\"*\n- **at one with nature**: closely connected to nature.\n\n> **IELTS Note:** Ở band 3.5–5.0, hãy ưu tiên từ vựng cơ bản chính xác và collocation tự nhiên thay vì học thuộc nhiều idiom."
+    },
+    {
+        "code": "T1_L",
+        "notes": [
+            "Listening: đọc câu hỏi trước để biết cần nghe giờ, ngày hay tên; nếu người nói sửa lại, ghi thông tin sau cùng."
+        ],
+        "skill": "LISTENING",
+        "title": "Cây trong thành phố — Listening",
+        "topic": "Cây cối: Listening",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Đọc câu hỏi trước để đoán thông tin cần nghe (giờ, ngày, tên, địa điểm).\n2. Ghi đúng thông tin sau cùng khi người nói tự sửa lại.\n3. Theo dõi bài nghe về một chủ đề quen thuộc như cây xanh trong thành phố.\n\n## Cách làm từng bước\n\n1. **Trước khi nghe:** đọc từng câu hỏi, gạch chân từ khóa, đoán loại từ cần điền.\n2. **Nghe từ khóa đồng nghĩa:** *trees in the park* có thể được nói là *the green area*.\n3. **Chờ hết ý:** người nói hay đưa một thông tin rồi sửa lại.\n4. **Sau khi nghe:** kiểm tra chính tả và định dạng giờ (9:30, 9.30 a.m.).\n\n## Ví dụ\n\n*\"The tree-planting tour starts at nine… sorry, at half past nine, from the main gate.\"*\n\n→ Giờ bắt đầu: **9:30**. Điểm xuất phát: **main gate**.\n\n## Cụm báo hiệu sửa lại\n\n- sorry, I mean…\n- actually, it's…\n- no, wait, that's changed to…\n\n## Vocabulary Core\n\n| Từ | Nghĩa |\n| --- | --- |\n| volunteer | tình nguyện viên |\n| plant a tree | trồng cây |\n| shade | bóng mát |\n\n## Lỗi thường gặp\n\n- Ghi thông tin đầu tiên nghe được.\n- Mải ghi một câu mà bỏ lỡ câu tiếp theo.\n\n> **IELTS Note:** Trong Listening, bạn chỉ nghe một lần. Đọc trước câu hỏi trong thời gian cho phép là cách tốt nhất để không bị lạc."
+    },
+    {
+        "code": "T1_W",
+        "notes": [
+            "Writing: bài luận nêu quan điểm cần nói rõ bạn đồng ý đến mức nào ngay ở mở bài, rồi mỗi đoạn thân bài đưa một lý do kèm ví dụ."
+        ],
+        "skill": "WRITING",
+        "title": "Cây trong thành phố — Writing",
+        "topic": "Task 2: mở bài và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Viết mở bài Task 2 nêu rõ mức độ đồng ý.\n2. Phát triển mỗi đoạn thân bài bằng một lý do và một ví dụ.\n3. Kết bài nhắc lại quan điểm bằng từ khác.\n\n## Cấu trúc bài nêu quan điểm\n\n- **Mở bài:** diễn đạt lại đề + câu nêu quan điểm (I strongly agree / I partly agree).\n- **Thân bài 1:** lý do thứ nhất → giải thích → ví dụ.\n- **Thân bài 2:** lý do thứ hai → giải thích → ví dụ.\n- **Kết bài:** nhắc lại quan điểm, không thêm ý mới.\n\n## Ví dụ\n\nĐề: *Cities should plant more trees along their streets. To what extent do you agree?*\n\n*I strongly agree that city councils should plant more trees, mainly because they lower summer temperatures and make streets healthier.*\n\n→ Câu có mức độ đồng ý (strongly agree) và báo trước hai lý do của thân bài.\n\n## Useful Language\n\n- **Quan điểm:** I firmly believe that…, In my view,…\n- **Lý do:** This is mainly because…, The main reason is that…\n- **Ví dụ:** For instance, in Singapore,…\n\n## Vocabulary Core\n\n| Từ | Nghĩa |\n| --- | --- |\n| provide shade | tạo bóng mát |\n| urban heat | nhiệt độ cao ở đô thị |\n| green space | không gian xanh |\n\n## Lỗi thường gặp\n\n- Mở bài không nêu quan điểm.\n- Nêu nhiều lý do nhưng không giải thích lý do nào.\n\n> **IELTS Note:** Task Response đòi hỏi quan điểm rõ ràng và nhất quán từ mở bài đến kết bài."
+    },
+    {
+        "code": "T2",
+        "notes": [
+            "Reading: câu hỏi về thời điểm (khi nào, mùa nào) thường có đáp án ở câu chứa từ chỉ thời gian; từ chuyên môn thường được giải thích ngay sau nó."
+        ],
+        "skill": "READING",
+        "title": "Rừng và mùa lá đổi màu",
+        "topic": "Cây cối: Reading",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Tìm đáp án cho câu hỏi về thời điểm (when, which season, how long).\n2. Hiểu thuật ngữ chuyên môn nhờ phần giải thích đi kèm trong bài.\n3. Đọc đúng các từ chỉ thứ tự thời gian: before, after, until.\n\n## Cách làm từng bước\n\n1. Xác định câu hỏi cần gì: mùa, tháng, năm hay một giai đoạn.\n2. Quét tìm từ chỉ thời gian: *in autumn, during, by the end of, once, until*.\n3. Đọc kỹ cả câu chứa từ đó: *before/after/until* có thể đảo thứ tự sự việc.\n4. Gặp thuật ngữ khó, tìm phần giải thích ngay sau dấu phẩy, sau \"which is\", \"known as\" hoặc trong ngoặc.\n\n## Ví dụ\n\n*Leaves change colour in autumn, when chlorophyll, the green pigment, breaks down.*\n\nCâu hỏi: *When do leaves change colour?* → **in autumn**. Cụm \"the green pigment\" giải thích nghĩa của chlorophyll.\n\n## Vocabulary Core\n\n| Từ | Nghĩa |\n| --- | --- |\n| chlorophyll | chất diệp lục |\n| pigment | sắc tố |\n| deciduous | rụng lá theo mùa |\n| evergreen | thường xanh |\n\n## Lỗi thường gặp\n\n- Nhầm tháng với mùa (October ≠ autumn nếu đề hỏi mùa).\n- Bỏ qua \"until\": *The leaves stay green until the nights get cold* nghĩa là lá đổi màu **sau** khi đêm lạnh.\n\n> **IELTS Note:** Đừng bỏ qua thuật ngữ lạ: IELTS Reading gần như luôn giải thích nó ngay trong bài."
+    },
+    {
+        "code": "T2_L",
+        "notes": [
+            "Listening: số và ngày thường được nói kèm thứ tự (the fifteenth) hoặc đơn vị (pounds); ghi đúng dạng câu hỏi yêu cầu."
+        ],
+        "skill": "LISTENING",
+        "title": "Rừng và mùa lá đổi màu — Listening",
+        "topic": "Cây cối: Listening",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nghe và ghi đúng số, ngày tháng và số tiền.\n2. Phân biệt các số dễ nhầm như -teen và -ty.\n3. Ghi thông tin theo đúng dạng câu hỏi yêu cầu.\n\n## Cách làm từng bước\n\n1. **Đoán dạng thông tin:** ngày (15 October), giá (£50), số lượng (300).\n2. **Nghe số thứ tự và đơn vị:** *the fifteenth*, *pounds*, *pence*, *per cent*.\n3. **Phân biệt -teen và -ty:** *fifTEEN* nhấn âm cuối và có âm /n/; *FIFty* nhấn âm đầu.\n4. **Viết đúng dạng:** nếu đề có sẵn \"£\", chỉ cần ghi số.\n\n## Ví dụ\n\n*\"The autumn leaves festival is on the fifteenth of October, and tickets cost fifty pence for children.\"*\n\n→ Ngày: **15 October**. Giá vé trẻ em: **50p**.\n\n## Cách nói ngày và số\n\n| Nghe | Viết |\n| --- | --- |\n| the third of May | 3 May |\n| two thousand and five | 2005 |\n| one point five | 1.5 |\n| a hundred and twenty | 120 |\n\n## Lỗi thường gặp\n\n- Nhầm 15 và 50, 13 và 30.\n- Ghi \"fifteen\" bằng chữ nhưng viết sai chính tả.\n- Quên đơn vị khi câu hỏi không cho sẵn.\n\n> **IELTS Note:** Số có thể viết bằng chữ số; viết chữ số an toàn hơn vì tránh được lỗi chính tả."
+    },
+    {
+        "code": "T2_W",
+        "notes": [
+            "Writing: dạng bàn hai quan điểm cần một đoạn cho mỗi quan điểm, rồi nêu rõ ý kiến của bạn."
+        ],
+        "skill": "WRITING",
+        "title": "Rừng và mùa lá đổi màu — Writing",
+        "topic": "Task 2: mạch lạc và hai quan điểm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Viết bài Task 2 dạng bàn hai quan điểm (discuss both views).\n2. Tách mỗi quan điểm vào một đoạn riêng.\n3. Nêu rõ ý kiến của bạn trong mở bài và kết bài.\n\n## Cấu trúc\n\n- **Mở bài:** diễn đạt lại đề + câu nêu ý kiến của bạn.\n- **Thân bài 1:** quan điểm thứ nhất, lý do và ví dụ.\n- **Thân bài 2:** quan điểm thứ hai, mở bằng *On the other hand*.\n- **Kết bài:** tóm tắt hai phía và nhắc lại ý kiến.\n\n## Ví dụ\n\nĐề: *Some people think forests should be opened to tourists, while others believe they should be protected from visitors. Discuss both views and give your opinion.*\n\n*On the one hand, forest tourism brings money to rural areas. On the other hand, large numbers of visitors can damage trees and disturb wildlife.*\n\n→ Hai quan điểm được tách rõ bằng từ nối.\n\n## Useful Language\n\n- *Some people argue that…*, *Supporters of this view claim…*\n- *Others believe…*, *Opponents point out that…*\n- *In my opinion, the benefits outweigh the drawbacks.*\n\n## Vocabulary Core\n\n| Từ | Nghĩa |\n| --- | --- |\n| eco-tourism | du lịch sinh thái |\n| wildlife | động vật hoang dã |\n| conservation | bảo tồn |\n\n## Lỗi thường gặp\n\n- Chỉ bàn một phía.\n- Quên nêu ý kiến riêng.\n\n> **IELTS Note:** Đề \"Discuss both views and give your opinion\" có hai yêu cầu; thiếu một trong hai thì Task Response bị giới hạn."
+    },
+    {
+        "code": "TF1",
+        "notes": [
+            "TRUE: đoạn văn nói giống. FALSE: nói ngược lại. NOT GIVEN: không nói tới. Mẹo: Bẫy hay gặp: chọn FALSE khi thông tin chỉ đơn giản là không có."
+        ],
+        "skill": "READING",
+        "title": "False hay Not Given?",
+        "topic": "True / False / Not Given",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Hiểu đúng ba đáp án TRUE, FALSE và NOT GIVEN.\n2. Phân biệt \"bài nói ngược lại\" (FALSE) với \"bài không nói tới\" (NOT GIVEN).\n3. So sánh từng phần của câu khẳng định với bài đọc.\n\n## Ba đáp án\n\n- **TRUE:** bài đọc nói cùng ý, thường bằng từ khác.\n- **FALSE:** bài đọc nói điều trái ngược với câu khẳng định.\n- **NOT GIVEN:** bài đọc không có thông tin để khẳng định hay phủ định.\n\n## Cách làm từng bước\n\n1. Gạch chân từ khóa và các từ \"giới hạn\" trong câu khẳng định: *all, only, always, never, every, more than*.\n2. Tìm phần bài đọc tương ứng (câu hỏi theo thứ tự bài).\n3. So từng phần: chủ thể, hành động, thời gian, số lượng.\n4. Tự hỏi: \"Bài có nói điều ngược lại không?\" Có → FALSE. Không có thông tin → NOT GIVEN.\n\n## Ví dụ\n\nBài: *\"The museum opens daily from 9 a.m.\"*\n\n- *The museum is closed on Mondays.* → **FALSE** (mâu thuẫn với \"daily\").\n- *The museum is free on Sundays.* → **NOT GIVEN** (bài không nói về giá).\n\n## Lỗi thường gặp\n\n- Chọn FALSE khi thông tin chỉ đơn giản là không có.\n- Dùng hiểu biết riêng thay vì dựa vào bài.\n- Bỏ qua từ giới hạn: *some* trong bài nhưng *all* trong câu khẳng định → FALSE.\n\n> **IELTS Note:** Câu hỏi Yes/No/Not Given hỏi ý kiến của tác giả, còn True/False/Not Given hỏi thông tin; cách làm giống nhau."
+    },
+    {
+        "code": "V50-1",
+        "notes": [
+            "Các chủ đề IELTS hay gặp: giáo dục, môi trường, công nghệ, sức khỏe, công việc. Học từ theo chủ đề: môi trường có pollution, recycle, renewable energy. Mỗi từ có nhiều dạng: danh từ (development), động từ (develop), tính từ (developed), trạng từ. Chọn dạng theo vị trí: sau \"the\" cần danh từ, trước danh từ cần tính từ, sau động từ thường cần trạng từ."
+        ],
+        "skill": "WRITING",
+        "title": "Từ vựng chủ đề và dạng từ",
+        "topic": "Từ vựng nền cho IELTS",
+        "theory": null
+    },
+    {
+        "code": "V50-2",
+        "notes": [
+            "Collocation là các từ hay đi cùng nhau: \"make a decision\" (không nói \"do a decision\"), \"play a role\", \"have an impact on\", \"raise awareness\". Dùng đúng collocation làm bài viết tự nhiên hơn. Diễn đạt lại (paraphrase) là nói cùng ý bằng từ khác: \"increase\" = \"rise\" = \"grow\", \"important\" = \"essential\", \"people\" = \"individuals\". IELTS thường paraphrase từ trong câu hỏi, nên học từ đồng nghĩa giúp bạn tìm đáp án nhanh hơn."
+        ],
+        "skill": "WRITING",
+        "title": "Cụm từ học thuật và từ diễn đạt lại",
+        "topic": "Từ vựng nền cho IELTS",
+        "theory": null
+    },
+    {
+        "code": "W1",
+        "notes": [
+            "Writing Task 1 mở bằng câu tổng quan nêu đặc điểm nổi bật nhất của biểu đồ, rồi mới đưa số liệu để chứng minh và so sánh."
+        ],
+        "skill": "WRITING",
+        "title": "Mô tả biểu đồ (Task 1)",
+        "topic": "Task 1: mô tả số liệu",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Viết câu tổng quan (overview) nêu đặc điểm nổi bật nhất của biểu đồ.\n2. Chọn và so sánh số liệu để chứng minh cho overview.\n3. Dùng ngôn ngữ so sánh và chỉ xu hướng chính xác.\n\n## Task 1 Structure\n\n- **Introduction:** diễn đạt lại đề bài bằng một câu.\n- **Overview:** 2 câu nêu xu hướng chính hoặc điểm khác biệt lớn nhất, không đưa số liệu chi tiết.\n- **Body 1 và Body 2:** nhóm số liệu theo logic (thời gian hoặc nhóm đối tượng) và so sánh.\n\n## Useful Language\n\n- **Compare:** higher than, twice as much as, the same as, whereas\n- **Trends:** rose, fell, remained stable, peaked at\n\n> **IELTS Note:** Thiếu overview là lỗi làm giảm điểm Task Achievement nhiều nhất ở Task 1; không đưa ý kiến cá nhân vào bài."
+    },
+    {
+        "code": "W2",
+        "notes": [
+            "Bài luận nêu quan điểm: mở bài nói rõ bạn đồng ý đến mức nào; mỗi đoạn thân bài mở bằng một câu chủ đề rồi chứng minh bằng lý do và ví dụ."
+        ],
+        "skill": "WRITING",
+        "title": "Luận quan điểm (Task 2)",
+        "topic": "Task 2: mở bài và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Nêu quan điểm rõ ràng ngay ở mở bài của bài luận.\n2. Viết đoạn thân bài có câu chủ đề, lý do và ví dụ.\n3. Viết kết luận nhắc lại quan điểm mà không lặp nguyên văn.\n\n## Opinion Essay Structure\n\n- **Introduction:** paraphrase đề + nêu quan điểm (thesis statement).\n- **Body 1 / Body 2:** mỗi đoạn một lý do chính: topic sentence, giải thích, ví dụ.\n- **Conclusion:** tóm tắt lý do và khẳng định lại quan điểm.\n\n## Useful Language\n\n- **Opinion:** In my opinion, I strongly believe that, From my point of view\n- **Reasons:** because, since, due to\n- **Examples:** for instance, such as\n\n> **IELTS Note:** Giữ một quan điểm nhất quán từ mở bài đến kết luận để đạt Task Response."
+    },
+    {
+        "code": "W3",
+        "notes": [
+            "Mở bài của Writing Task 2 làm hai việc: diễn đạt lại đề bằng từ ngữ của bạn (không chép nguyên văn) và nêu rõ quan điểm. Mỗi đoạn thân bài mở bằng một câu chủ đề (topic sentence) nói ý chính của cả đoạn: câu này mang tính khái quát, có lý do cốt lõi; ví dụ và số liệu để dành cho các câu sau. Câu chủ đề quá chung chung (\"Nhiều người làm việc ở nhà\") hoặc là một ví dụ lẻ đều chưa đạt."
+        ],
+        "skill": "WRITING",
+        "title": "Mở bài và câu chủ đề (Task 2)",
+        "topic": "Task 2: mở bài và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Diễn đạt lại đề bài ở mở bài thay vì chép nguyên văn.\n2. Viết câu chủ đề nêu ý chính của đoạn thân bài.\n3. Phân biệt câu chủ đề với ví dụ và chi tiết.\n\n## Core Ideas\n\n- **Paraphrase:** đổi từ vựng và cấu trúc, giữ nguyên nghĩa. *\"Many people believe...\" -> \"A large number of individuals consider...\"*\n- **Topic sentence:** câu khái quát đứng đầu đoạn, nêu ý chính và lý do cốt lõi.\n- **Thesis statement:** câu nêu quan điểm của bạn trong mở bài.\n\n## Common Mistakes\n\n- Chép lại đề bài.\n- Câu chủ đề quá chung chung (\"Nhiều người làm việc ở nhà\") hoặc chỉ là một ví dụ.\n\n> **IELTS Note:** Người chấm đọc mở bài và câu chủ đề trước tiên để nắm lập luận của bạn."
+    },
+    {
+        "code": "W4",
+        "notes": [
+            "Từ nối giúp người chấm thấy đường đi của lập luận. Chọn theo chức năng: đối lập (however, whereas, on the other hand), nguyên nhân (because, since, due to), kết quả (therefore, consequently, as a result), bổ sung (moreover, in addition). Lưu ý vị trí và dấu câu: \"however\" đứng đầu câu mới hoặc sau dấu chấm phẩy, còn \"because\" nối hai mệnh đề trong cùng một câu. Dùng quá nhiều từ nối một cách máy móc cũng làm bài kém tự nhiên."
+        ],
+        "skill": "WRITING",
+        "title": "Từ nối và mạch lạc",
+        "topic": "Task 2: mạch lạc và hai quan điểm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Chọn từ nối theo chức năng: đối lập, nguyên nhân, kết quả, bổ sung.\n2. Dùng từ nối đúng vị trí và dấu câu.\n3. Tránh lạm dụng từ nối làm bài viết máy móc.\n\n## Linking Words by Function\n\n- **Contrast:** however, whereas, although, on the other hand\n- **Reason:** because, since, due to\n- **Result:** therefore, consequently, as a result\n- **Addition:** moreover, in addition, furthermore\n- **Example and conclusion:** for instance, in conclusion\n\n## Punctuation\n\n- *However* đứng đầu câu mới, theo sau là dấu phẩy: *\"Cars are convenient. However, they cause pollution.\"*\n- *Because* nối hai mệnh đề trong cùng một câu; *because of* đi với danh từ.\n\n> **IELTS Note:** Coherence and Cohesion chấm sự mạch lạc của ý trước, số lượng từ nối không quyết định điểm."
+    },
+    {
+        "code": "W5",
+        "notes": [
+            "Writing Task 1 cần vốn từ chỉ xu hướng chính xác. Tăng: rise, increase, grow, climb. Giảm: fall, decrease, decline, drop. Giữ nguyên: remain stable, stay unchanged, level off. Điểm cao nhất: peak at / reach a peak of. Kết hợp thêm trạng từ chỉ mức độ (sharply, gradually, slightly) và mốc thời gian (between 2010 and 2012) để mô tả đủ ý; tránh lặp đi lặp lại một động từ."
+        ],
+        "skill": "WRITING",
+        "title": "Mô tả xu hướng (Task 1)",
+        "topic": "Task 1: mô tả số liệu",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Dùng động từ và danh từ chỉ xu hướng tăng, giảm, giữ nguyên.\n2. Thêm trạng từ chỉ mức độ và mốc thời gian để mô tả đủ ý.\n3. Tránh lặp lại một động từ trong cả bài.\n\n## Trend Vocabulary\n\n- **Increase:** rise, increase, grow, climb, soar\n- **Decrease:** fall, decrease, decline, drop, plummet\n- **No change:** remain stable, stay unchanged, level off\n- **Highest point:** peak at, reach a peak of\n\n## Adverbs and Prepositions\n\n- **Degree:** sharply, dramatically, gradually, slightly\n- **Prepositions:** rose *from* 40 *to* 65, rose *by* 25, peaked *at* 900\n\n> **IELTS Note:** Dùng đúng thì quá khứ khi biểu đồ nói về các năm đã qua và nêu rõ mốc thời gian."
+    },
+    {
+        "code": "W50-1",
+        "notes": [
+            "Câu ghép nối hai mệnh đề độc lập bằng liên từ and (thêm), but (đối lập), so (kết quả), or (lựa chọn). Đặt dấu phẩy trước liên từ khi hai mệnh đề đều dài: \"The city is crowded, but it offers many jobs.\" Không nối hai câu chỉ bằng dấu phẩy (\"The city is crowded, it offers many jobs\" là sai). Câu ghép giúp bài viết bớt rời rạc so với nhiều câu đơn ngắn."
+        ],
+        "skill": "WRITING",
+        "title": "Nối hai ý thành câu ghép",
+        "topic": "Câu ghép và đoạn nêu ý kiến",
+        "theory": null
+    },
+    {
+        "code": "W50-2",
+        "notes": [
+            "Đoạn nêu ý kiến bắt đầu bằng câu chủ đề nói rõ quan điểm: \"In my opinion, students should learn to cook at school.\" Tiếp theo là hai lý do, mỗi lý do kèm ví dụ hoặc giải thích, nối bằng \"Firstly\", \"In addition\", \"For example\". Câu kết nhắc lại quan điểm bằng cách khác. Dùng câu ghép và câu phức để nối ý, nhưng mỗi câu chỉ nên mang một ý chính."
+        ],
+        "skill": "WRITING",
+        "title": "Đoạn văn nêu ý kiến",
+        "topic": "Câu ghép và đoạn nêu ý kiến",
+        "theory": null
+    },
+    {
+        "code": "W50-3",
+        "notes": [
+            "Biểu đồ cột cần ba việc: nêu chủ đề (\"The chart shows...\"), nói giá trị cao nhất và thấp nhất (\"Cycling was the most popular, while walking was the least popular\") và so sánh hai mục (\"Twice as many people cycled as walked\"). Dùng so sánh hơn và nhất đã học. Không liệt kê mọi số liệu, chỉ chọn điểm nổi bật."
+        ],
+        "skill": "WRITING",
+        "title": "Mô tả biểu đồ đơn giản",
+        "topic": "Mô tả số liệu và viết thư",
+        "theory": null
+    },
+    {
+        "code": "W50-4",
+        "notes": [
+            "Email cho bạn có chào (\"Hi Linh,\"), lý do viết (\"I'm writing to ask if you'd like to...\"), thông tin cần thiết (khi nào, ở đâu) và kết thân thiện (\"Let me know! Best wishes, Hoa\"). Dùng dạng rút gọn (I'm, don't) được, nhưng câu vẫn đúng ngữ pháp và đủ ý. Nêu rõ giờ và nơi để người đọc trả lời được ngay."
+        ],
+        "skill": "WRITING",
+        "title": "Viết email thân mật",
+        "topic": "Mô tả số liệu và viết thư",
+        "theory": null
+    },
+    {
+        "code": "W60-1",
+        "notes": [
+            "Thì hiện tại hoàn thành nối quá khứ với hiện tại: \"The population has doubled since 1990.\" Quá khứ hoàn thành chỉ việc xảy ra trước một mốc quá khứ: \"By 2010, sales had reached 5 million.\" Tương lai hoàn thành dùng cho dự báo: \"By 2030, the figure will have fallen.\" Từ mô tả xu hướng: rise, increase, climb (tăng); fall, drop, decline (giảm); remain stable, level off (ổn định); peak at (đạt đỉnh). Thêm mức độ: sharply, steadily, slightly."
+        ],
+        "skill": "WRITING",
+        "title": "Thì hoàn thành và từ mô tả xu hướng",
+        "topic": "Task 1: mô tả số liệu",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Chọn đúng thì hoàn thành khi mô tả số liệu qua nhiều mốc thời gian.\n2. Dùng động từ và danh từ chỉ xu hướng chính xác.\n3. Thêm trạng từ chỉ mức độ để mô tả thay đổi.\n\n## Grammar Core\n\n- **Hiện tại hoàn thành:** nối quá khứ với hiện tại. *\"The population has doubled since 1990.\"*\n- **Quá khứ hoàn thành:** trước một mốc quá khứ. *\"By 2010, sales had reached 5 million.\"*\n- **Tương lai hoàn thành:** trước một mốc tương lai (dự báo). *\"By 2030, the figure will have fallen to 20%.\"*\n- **Quá khứ đơn:** mốc đã qua và đã xác định. *\"In 2005, sales rose to 3 million.\"*\n\n## Từ mô tả xu hướng\n\n| Xu hướng | Động từ | Danh từ |\n| --- | --- | --- |\n| tăng | rise, increase, climb | a rise, an increase |\n| giảm | fall, drop, decline | a fall, a decline |\n| ổn định | remain stable, level off | a plateau |\n| đỉnh | peak at | a peak |\n\nMức độ: **sharply, dramatically** (mạnh), **steadily** (đều), **slightly** (nhẹ).\n\n## Ví dụ\n\n*Between 2000 and 2010, car sales rose steadily. By 2010, they had reached 5 million, and since then they have remained stable.*\n\n## Lỗi thường gặp\n\n- Dùng quá khứ đơn với \"since\": viết *has risen since 2010*, không viết ~~rose since 2010~~.\n- Dùng \"increase\" sai dạng: *an increase **in** sales*, *sales increased **by** 10%*.\n\n> **IELTS Note:** Đa dạng cấu trúc (động từ + trạng từ, danh từ + tính từ) giúp tăng điểm Grammatical Range and Accuracy."
+    },
+    {
+        "code": "W60-2",
+        "notes": [
+            "Task 1 không yêu cầu mô tả mọi con số. Hãy chọn đặc điểm chính: xu hướng chung, số cao nhất và thấp nhất, sự thay đổi lớn nhất, và các so sánh nổi bật. Đoạn tổng quan (overview) nêu 2–3 đặc điểm này mà không cần số liệu cụ thể. Thân bài đưa số liệu để chứng minh, nhóm các mục giống nhau lại. Câu tổng quan thiếu là lỗi phổ biến làm mất điểm Task Achievement."
+        ],
+        "skill": "WRITING",
+        "title": "Chọn đặc điểm chính trong Task 1",
+        "topic": "Task 1: mô tả số liệu",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Chọn 2–3 đặc điểm chính (key features) của biểu đồ.\n2. Viết đoạn overview không cần số liệu chi tiết.\n3. Nhóm số liệu giống nhau để viết thân bài gọn.\n\n## Cách tìm đặc điểm chính\n\n1. **Xu hướng chung:** đa số các mục tăng, giảm hay ổn định?\n2. **Cực trị:** mục cao nhất, thấp nhất, đỉnh của cả giai đoạn.\n3. **Thay đổi lớn nhất:** mục tăng hoặc giảm mạnh nhất.\n4. **Điểm giao nhau:** khi một mục vượt mục khác.\n\n## Ví dụ\n\nBiểu đồ: điện từ than giảm từ 60% xuống 30%, điện mặt trời tăng từ 2% lên 25% (2000–2020).\n\n*Overall, coal fell sharply while solar power rose the fastest, and by the end of the period the two sources were almost equal.*\n\n→ Ba đặc điểm (than giảm, mặt trời tăng nhanh nhất, hai nguồn gần bằng nhau), không có con số.\n\n## Nhóm số liệu\n\n- Nhóm theo xu hướng: các mục cùng tăng vào một đoạn, các mục cùng giảm vào đoạn kia.\n- Hoặc nhóm theo thời gian: giai đoạn đầu và giai đoạn cuối.\n\n## Lỗi thường gặp\n\n- Mô tả lần lượt từng con số như một danh sách.\n- Overview đưa số liệu chi tiết.\n- Bỏ qua mục nổi bật nhất vì nó khó mô tả.\n\n> **IELTS Note:** Thiếu overview rõ ràng thì Task Achievement khó vượt band 5; chọn đúng đặc điểm chính quan trọng hơn mô tả nhiều số."
+    },
+    {
+        "code": "W60-3",
+        "notes": [
+            "Một đoạn văn mạch lạc khi các câu nối với nhau rõ ràng. Dùng từ thay thế để tránh lặp: \"Many students work part-time. This helps them...\" (\"This\" chỉ việc đi làm thêm). Dùng đại từ (they, it), từ đồng nghĩa và từ nối vừa đủ, không nhồi \"Moreover, Furthermore\" vào mọi câu. Mỗi câu nên bắt đầu bằng thông tin đã biết và kết thúc bằng thông tin mới."
+        ],
+        "skill": "WRITING",
+        "title": "Liên kết trong đoạn văn",
+        "topic": "Task 2: mạch lạc và hai quan điểm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Viết đoạn văn có các câu nối với nhau rõ ràng.\n2. Dùng từ thay thế và đại từ để tránh lặp.\n3. Dùng từ nối vừa đủ, đúng chức năng.\n\n## Công cụ liên kết\n\n- **Từ thay thế:** *this, these, such*. *\"Many students work part-time. **This** helps them gain experience.\"*\n- **Đại từ:** *they, it, them* chỉ rõ một danh từ đứng trước.\n- **Từ đồng nghĩa:** *students → young people → learners*.\n- **Từ nối:** *however, as a result, for example*, chỉ dùng khi cần.\n\n## Cách viết từng bước\n\n1. Mở đoạn bằng câu chủ đề.\n2. Mỗi câu sau bắt đầu bằng **thông tin đã biết** (nhắc lại ý câu trước) và kết thúc bằng **thông tin mới**.\n3. Kiểm tra mỗi đại từ: người đọc có biết ngay nó chỉ cái gì không?\n\n## Ví dụ\n\n*Many students work part-time. This helps them gain experience. However, such jobs can also take time away from their studies.*\n\n→ \"This\" = việc đi làm thêm; \"them\" = students; \"such jobs\" = part-time work.\n\n## Lỗi thường gặp\n\n- Đại từ không rõ chỉ cái gì: *\"Parents and teachers disagree, and they…\"*\n- Nhồi *Moreover, Furthermore* vào mọi câu.\n- Lặp nguyên một danh từ nhiều lần.\n\n> **IELTS Note:** Coherence and Cohesion đánh giá liên kết tự nhiên. Dùng tham chiếu (this, these) đúng chỗ thường được đánh giá cao hơn dùng nhiều từ nối."
+    },
+    {
+        "code": "W60-4",
+        "notes": [
+            "Một bài Task 2 nêu quan điểm gồm bốn đoạn.\n\n- Mở bài: diễn đạt lại đề bằng từ ngữ của bạn và nêu rõ mức độ đồng ý.\n- Thân bài 1 và 2: mỗi đoạn mở bằng một câu chủ đề nêu một lý do, rồi giải thích và đưa một ví dụ cụ thể.\n- Kết bài: nhắc lại quan điểm bằng từ ngữ khác, không thêm ý mới.\n\nGiữ một quan điểm từ đầu đến cuối và viết ít nhất 250 từ. Dành 5 phút lập dàn ý trước khi viết và 3 phút đọc lại để sửa lỗi."
+        ],
+        "skill": "WRITING",
+        "title": "Viết cả bài: Task 2 nêu quan điểm",
+        "topic": "Task 2: mở bài và lập luận",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Lập dàn ý cho một bài Task 2 nêu quan điểm trong 5 phút.\n2. Ghép mở bài, hai đoạn thân bài và kết bài thành một bài trên 250 từ.\n3. Tự kiểm tra bài theo bốn tiêu chí chấm.\n\n## Quy trình 40 phút\n\n1. **Phân tích đề (2 phút):** gạch chân chủ đề và câu hỏi (To what extent do you agree?).\n2. **Lập dàn ý (5 phút):** quan điểm + hai lý do + một ví dụ cho mỗi lý do.\n3. **Viết (30 phút):** mở bài 40–50 từ, mỗi thân bài 80–100 từ, kết bài 30–40 từ.\n4. **Đọc lại (3 phút):** sửa chia động từ, số ít/số nhiều, mạo từ.\n\n## Ví dụ mở bài\n\n*Some people think that governments should spend more on public transport than on roads. I strongly agree with this view, as buses and trains reduce traffic and pollution.*\n\n→ Câu 1 diễn đạt lại đề, câu 2 nêu quan điểm và hai lý do.\n\n## Mẫu đoạn thân bài\n\n- **Topic sentence:** The main reason is that…\n- **Explanation:** This means that…\n- **Example:** For example, in Seoul…\n\n## Lỗi thường gặp\n\n- Đổi quan điểm giữa bài (mở bài đồng ý, kết bài lại phản đối).\n- Kết bài thêm ý mới.\n- Viết dưới 250 từ.\n\n> **IELTS Note:** Task 2 chiếm hai phần ba điểm Writing. Bốn tiêu chí là Task Response, Coherence and Cohesion, Lexical Resource và Grammatical Range and Accuracy."
+    },
+    {
+        "code": "W60-5",
+        "notes": [
+            "Một bài Task 1 gồm ba phần.\n\n- Mở bài: một câu diễn đạt lại đề (The chart shows ...).\n- Overview: hai đến ba câu nêu xu hướng chung và đặc điểm nổi bật, không có số liệu chi tiết.\n- Thân bài: một hoặc hai đoạn nhóm các số liệu giống nhau, so sánh và dùng số liệu làm bằng chứng.\n\nDùng từ chỉ xu hướng và thì phù hợp: quá khứ đơn cho mốc đã qua, hiện tại hoàn thành hoặc quá khứ hoàn thành khi nối hai mốc thời gian. Không đưa ý kiến cá nhân và viết ít nhất 150 từ."
+        ],
+        "skill": "WRITING",
+        "title": "Viết cả bài: Task 1 mô tả biểu đồ",
+        "topic": "Task 1: mô tả số liệu",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Ghép một bài Task 1 hoàn chỉnh trên 150 từ trong 20 phút.\n2. Viết mở bài, overview và thân bài đúng chức năng.\n3. Tự kiểm tra bài trước khi nộp.\n\n## Cấu trúc bài Task 1\n\n- **Mở bài (1 câu):** diễn đạt lại đề. *The chart shows… → The bar chart compares…*\n- **Overview (2 câu):** xu hướng chung và đặc điểm nổi bật, không có số liệu chi tiết.\n- **Thân bài 1 và 2:** nhóm số liệu, so sánh, dùng số làm bằng chứng.\n\n## Quy trình 20 phút\n\n1. **3 phút:** đọc đề, xác định đơn vị và mốc thời gian, chọn đặc điểm chính.\n2. **15 phút:** viết theo cấu trúc trên.\n3. **2 phút:** kiểm tra thì, đơn vị (%, million) và số từ.\n\n## Ví dụ overview\n\n*Overall, rail travel grew dramatically over the period, while the number of bus passengers fell. Cars remained the most popular means of transport throughout.*\n\n## Useful Language\n\n- **So sánh:** higher than, twice as many as, whereas\n- **Xu hướng:** rose steadily, fell sharply, peaked at\n- **Ước lượng:** approximately, just over, nearly\n\n## Lỗi thường gặp\n\n- Đưa ý kiến cá nhân hoặc giải thích nguyên nhân (\"because people prefer trains\").\n- Chép nguyên đề vào mở bài.\n- Không có kết bài cũng được, nhưng không được thiếu overview.\n\n> **IELTS Note:** Task 1 chỉ chiếm một phần ba điểm Writing; đừng dành quá 20 phút cho phần này."
+    },
+    {
+        "code": "W60-6",
+        "notes": [
+            "Một bài Task 2 thảo luận hai quan điểm gồm bốn đoạn.\n\n- Mở bài: diễn đạt lại đề, nói rằng bạn sẽ bàn cả hai phía và nêu ý kiến của mình.\n- Thân bài 1: quan điểm thứ nhất với lý do và ví dụ.\n- Thân bài 2: quan điểm thứ hai theo cấu trúc tương tự, mở bằng từ nối đối lập như On the other hand.\n- Kết bài: tóm tắt hai phía và nhắc lại ý kiến.\n\nDùng từ nối và đại từ tham chiếu (this, these, they) để các câu và các đoạn liền mạch mà không lặp từ. Viết ít nhất 250 từ."
+        ],
+        "skill": "WRITING",
+        "title": "Viết cả bài: Task 2 thảo luận hai quan điểm",
+        "topic": "Task 2: mạch lạc và hai quan điểm",
+        "theory": "## Learning Outcomes\n\nSau bài học, bạn có thể:\n\n1. Ghép một bài Task 2 thảo luận hai quan điểm trên 250 từ.\n2. Cân bằng độ dài hai đoạn thân bài.\n3. Liên kết các đoạn bằng từ nối và tham chiếu.\n\n## Dàn ý bốn đoạn\n\n1. **Mở bài:** diễn đạt lại đề, nói rằng bài sẽ bàn cả hai phía, nêu ý kiến của bạn.\n2. **Thân bài 1:** quan điểm thứ nhất → lý do → ví dụ.\n3. **Thân bài 2:** quan điểm thứ hai, mở bằng từ nối đối lập → lý do → ví dụ. Thường đặt quan điểm bạn đồng ý ở đoạn này.\n4. **Kết bài:** tóm tắt hai phía, nhắc lại ý kiến, không thêm ý mới.\n\n## Ví dụ\n\nĐề: *Some people think children should start learning a foreign language at primary school, while others think it is better to begin at secondary school.*\n\n*Some argue that older children learn grammar more efficiently. On the other hand, many experts claim that young children learn languages more naturally. In my view, an early start is more beneficial.*\n\n## Quy trình 40 phút\n\n- 5 phút: dàn ý hai quan điểm và ý kiến riêng.\n- 30 phút: viết, mỗi thân bài khoảng 90 từ.\n- 5 phút: kiểm tra từ nối và lỗi ngữ pháp.\n\n## Lỗi thường gặp\n\n- Một đoạn thân bài rất dài, đoạn kia chỉ hai câu.\n- Ý kiến ở mở bài khác ý kiến ở kết bài.\n\n> **IELTS Note:** Bạn có thể đồng ý một phần với cả hai phía, miễn là ý kiến đó được nói rõ và nhất quán."
+    },
+    {
+        "code": "W65-1",
+        "notes": [
+            "Dạng \"Discuss both views and give your own opinion\": mỗi quan điểm một đoạn thân bài có lý do và ví dụ; ý kiến riêng nêu ở mở bài và nhắc lại ở kết luận. Đừng chỉ liệt kê, hãy giải thích vì sao mỗi lý do quan trọng."
+        ],
+        "skill": "WRITING",
+        "title": "Bàn hai quan điểm và nêu ý kiến",
+        "topic": "Bàn luận hai quan điểm (Task 2)",
+        "theory": null
+    },
+    {
+        "code": "W70-1",
+        "notes": [
+            "Band 7 cần nhiều cấu trúc phức được dùng chính xác: mệnh đề quan hệ rút gọn (\"Students living far from campus...\"), câu điều kiện loại 2 và 3, đảo ngữ nhẹ (\"Not only does it save money, but it also...\"), cụm phân từ (\"Having finished the survey, the researchers...\"). Mục tiêu không phải câu dài mà là câu rõ ý và không sai ngữ pháp. Một câu phức sai còn mất điểm hơn hai câu đơn đúng."
+        ],
+        "skill": "WRITING",
+        "title": "Cấu trúc câu phức nâng cao",
+        "topic": "Câu phức, phát triển ý và dùng từ chính xác",
+        "theory": null
+    },
+    {
+        "code": "W70-2",
+        "notes": [
+            "Một ý được phát triển đầy đủ gồm: luận điểm, giải thích vì sao, ví dụ cụ thể và hệ quả hoặc liên hệ lại câu hỏi. Lỗi phổ biến ở band 6 là liệt kê nhiều ý mà ý nào cũng chỉ một câu. Ở band 7, mỗi đoạn thân bài nên tập trung một ý chính và đào sâu nó. Hỏi \"So what?\" sau mỗi câu để biết mình đã giải thích đủ chưa."
+        ],
+        "skill": "WRITING",
+        "title": "Phát triển ý trong Task 2",
+        "topic": "Câu phức, phát triển ý và dùng từ chính xác",
+        "theory": null
+    },
+    {
+        "code": "W70-3",
+        "notes": [
+            "Lexical Resource band 7 đòi hỏi từ chính xác, không chỉ từ \"khó\". Phân biệt từ gần nghĩa: \"affect\" (động từ) và \"effect\" (danh từ); \"economic\" (thuộc kinh tế) và \"economical\" (tiết kiệm); \"problem\" và \"issue\". Chọn từ đúng sắc thái: \"a dramatic rise\" mạnh hơn \"a noticeable rise\". Tránh từ chung chung như \"good\", \"bad\", \"things\" khi có từ cụ thể hơn."
+        ],
+        "skill": "WRITING",
+        "title": "Dùng từ chính xác",
+        "topic": "Câu phức, phát triển ý và dùng từ chính xác",
+        "theory": null
+    },
+    {
+        "code": "W80-1",
+        "notes": [
+            "Văn phong học thuật tránh cảm xúc và khẳng định tuyệt đối. Thay \"Everybody knows that social media is terrible\" bằng \"There is growing evidence that heavy social media use may harm young people's sleep\". Dùng từ giảm nhẹ (may, tend to, arguably), danh từ hóa (\"the rise in prices\" thay cho \"prices went up a lot\") và chủ ngữ khách quan. Không viết tắt (don't), không hỏi tu từ, không dùng \"you\" để nói chung."
+        ],
+        "skill": "WRITING",
+        "title": "Văn phong học thuật tinh tế",
+        "topic": "Văn phong học thuật tinh tế",
+        "theory": null
+    },
+    {
+        "code": "W80-2",
+        "notes": [
+            "Lập luận ở band 8 thừa nhận phản biện rồi giới hạn hoặc phản bác nó: \"Admittedly, a sugar tax raises prices for poorer families; however, the revenue could fund free school meals.\" Kết luận có điều kiện (\"provided that\", \"as long as\") cho thấy bạn thấy được độ phức tạp của vấn đề mà vẫn giữ quan điểm rõ. Nhượng bộ không có nghĩa là đổi ý: phần phản bác phải mạnh hơn phần thừa nhận."
+        ],
+        "skill": "WRITING",
+        "title": "Lập luận cân bằng và nhượng bộ",
+        "topic": "Lập luận cân bằng và nhượng bộ",
+        "theory": null
+    }
+]

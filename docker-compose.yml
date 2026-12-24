@@ -1,0 +1,14 @@
+# Model chạy trên máy. Lần đầu cần tải model:
+#   docker compose up -d
+#   docker compose exec ollama ollama pull gemma3:4b
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+    gpus: all  # cần card NVIDIA; máy không có thì xóa dòng này, chạy bằng CPU chậm hơn
+
+volumes:
+  ollama:
