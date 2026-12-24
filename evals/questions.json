@@ -11,6 +11,7 @@
   {"question": "cach phan biet so fifteen va fifty khi nghe", "kind": "lesson", "lessons": ["L50-4", "LS1"], "answer_has": ["nhấn"]},
   {"question": "Bài Reading có bao nhiêu phút và bao nhiêu câu?", "kind": "lesson", "lessons": ["R50-8", "R80-2"], "answer_has": ["60", "40"]},
   {"question": "Làm sao để bài viết của tôi đỡ rời rạc?", "kind": "lesson", "lessons": ["W4", "W60-3"]},
+  {"question": "Speaking Part 3 khác Part 1 chỗ nào?", "kind": "lesson", "lessons": ["S6-3"]},
 
   {"question": "mitigate", "kind": "dictionary", "expect": "giảm nhẹ"},
   {"question": "abundant nghĩa là gì?", "kind": "dictionary", "expect": "dồi dào"},
