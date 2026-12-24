@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Xuất lại data/*.json từ migration của content-service và library-service. Cần Docker.
-#   bash tools/export_data.sh ../backend
+#   bash tools/export_data.sh ../..
 # Chỉ lấy lý thuyết của bài đã xuất bản và từ đang dùng; không lấy câu hỏi, đáp án hay lời giải.
 set -euo pipefail
 export MSYS_NO_PATHCONV=1
